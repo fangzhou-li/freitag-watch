@@ -1,5 +1,391 @@
 [
   {
+    "id": "F141_000004464771",
+    "sku": "F141_000004464771",
+    "official_item_number": "000004464771",
+    "model": "F141",
+    "family": "F141",
+    "name": "BERYL",
+    "full_name": "F141 BERYL",
+    "source_key": "F141",
+    "source_url": "https://freitag.ch/en_US/products/f141-beryl",
+    "url": "https://freitag.ch/en_US/products/f141-beryl?v=000004464771",
+    "images": [
+      "https://frtg-product-images.s3.amazonaws.com/000004464771_1-20261104183055.png",
+      "https://frtg-product-images.s3.amazonaws.com/000004464771_2-20261104183057.png",
+      "https://frtg-product-images.s3.amazonaws.com/000004464771_3-20261104183059.png",
+      "https://frtg-product-images.s3.amazonaws.com/000004464771_4-20261104183100.png"
+    ],
+    "price": 240.0,
+    "currency": "USD",
+    "primary_color": "红色",
+    "secondary_colors": [],
+    "official_attributes": {
+      "description": null,
+      "design": "未标注",
+      "finish": "未标注",
+      "good_type": null
+    },
+    "first_seen_at": "2026-12-18T14:13:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
+    "status": "available",
+    "previous_status": null,
+    "missing_checks": 0,
+    "listing_count": 1,
+    "is_relisted": false,
+    "pattern": {
+      "categories": [
+        "B 特殊几何图案"
+      ],
+      "confidence": 0.45,
+      "level": "普通",
+      "method": "用户参考稀有皮特征 v1（文字、具象/摄影、黑白图像、虹彩）+ 本地可解释规则，未使用付费视觉 API",
+      "metrics": {
+        "coarse_edge_density": 0.0415,
+        "coarse_entropy": 6.962,
+        "column_jump_ratio": 0.0952,
+        "dominant_color_ratio": 0.1675,
+        "edge_density": 0.1031,
+        "entropy": 6.671,
+        "meaningful_colors": 11.0,
+        "meaningful_hues": 2.0,
+        "nearest_history_hash_distance": 38.0,
+        "row_jump_ratio": 0.0952,
+        "saturation": 0.3374
+      },
+      "ocr_available": true,
+      "ocr_text": "FREITAG",
+      "perceptual_hash": "007f007f407f007e003e003f003f003f01ff07e30fe107e107ff07ff00026000",
+      "reason": "多个大面积色块并存，且没有单一颜色占绝对主导",
+      "reference_match": {
+        "categories": [],
+        "email_eligible": false,
+        "matched": false,
+        "reason": "未命中用户参考稀有皮的主题特征",
+        "score": 0,
+        "source_count": 16,
+        "version": "2026-10-28-user-reference-v2"
+      },
+      "score": 12,
+      "worth_email": false
+    },
+    "status_history": [
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "new",
+        "status": "available"
+      }
+    ]
+  },
+  {
+    "id": "F141_000004501735",
+    "sku": "F141_000004501735",
+    "official_item_number": "000004501735",
+    "model": "F141",
+    "family": "F141",
+    "name": "BERYL",
+    "full_name": "F141 BERYL",
+    "source_key": "F141",
+    "source_url": "https://freitag.ch/en_US/products/f141-beryl",
+    "url": "https://freitag.ch/en_US/products/f141-beryl?v=000004501735",
+    "images": [
+      "https://frtg-product-images.s3.amazonaws.com/000004501735_1-20260902154620.png",
+      "https://frtg-product-images.s3.amazonaws.com/000004501735_2-20260902154621.png",
+      "https://frtg-product-images.s3.amazonaws.com/000004501735_3-20260902154622.png",
+      "https://frtg-product-images.s3.amazonaws.com/000004501735_4-20260902154623.png"
+    ],
+    "price": 240.0,
+    "currency": "USD",
+    "primary_color": "黑色",
+    "secondary_colors": [],
+    "official_attributes": {
+      "description": null,
+      "design": "未标注",
+      "finish": "未标注",
+      "good_type": null
+    },
+    "first_seen_at": "2026-12-18T14:13:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
+    "status": "available",
+    "previous_status": null,
+    "missing_checks": 0,
+    "listing_count": 1,
+    "is_relisted": false,
+    "pattern": {
+      "categories": [
+        "B 特殊几何图案"
+      ],
+      "confidence": 0.45,
+      "level": "普通",
+      "method": "用户参考稀有皮特征 v1（文字、具象/摄影、黑白图像、虹彩）+ 本地可解释规则，未使用付费视觉 API",
+      "metrics": {
+        "coarse_edge_density": 0.0643,
+        "coarse_entropy": 6.818,
+        "column_jump_ratio": 0.1429,
+        "dominant_color_ratio": 0.1328,
+        "edge_density": 0.0722,
+        "entropy": 6.418,
+        "meaningful_colors": 11.0,
+        "meaningful_hues": 0.0,
+        "nearest_history_hash_distance": 74.0,
+        "row_jump_ratio": 0.1429,
+        "saturation": 0.1122
+      },
+      "ocr_available": true,
+      "ocr_text": "I",
+      "perceptual_hash": "00e0004000400040007ffc7ffc7ffc62ac408c61cc4c8c4c0c600c600c406000",
+      "reason": "检测到较明显的条纹/几何边界候选；多个大面积色块并存，且没有单一颜色占绝对主导",
+      "reference_match": {
+        "categories": [],
+        "email_eligible": false,
+        "matched": false,
+        "reason": "未命中用户参考稀有皮的主题特征",
+        "score": 0,
+        "source_count": 16,
+        "version": "2026-10-28-user-reference-v2"
+      },
+      "score": 26,
+      "worth_email": false
+    },
+    "status_history": [
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "new",
+        "status": "available"
+      }
+    ]
+  },
+  {
+    "id": "F141_000004501794",
+    "sku": "F141_000004501794",
+    "official_item_number": "000004501794",
+    "model": "F141",
+    "family": "F141",
+    "name": "BERYL",
+    "full_name": "F141 BERYL",
+    "source_key": "F141",
+    "source_url": "https://freitag.ch/en_US/products/f141-beryl",
+    "url": "https://freitag.ch/en_US/products/f141-beryl?v=000004501794",
+    "images": [
+      "https://frtg-product-images.s3.amazonaws.com/000004501794_1-20261104182204.png",
+      "https://frtg-product-images.s3.amazonaws.com/000004501794_2-20261104182206.png",
+      "https://frtg-product-images.s3.amazonaws.com/000004501794_3-20261104182208.png",
+      "https://frtg-product-images.s3.amazonaws.com/000004501794_4-20261104182210.png"
+    ],
+    "price": 240.0,
+    "currency": "USD",
+    "primary_color": "黑色",
+    "secondary_colors": [],
+    "official_attributes": {
+      "description": null,
+      "design": "未标注",
+      "finish": "未标注",
+      "good_type": null
+    },
+    "first_seen_at": "2026-12-18T14:13:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
+    "status": "available",
+    "previous_status": null,
+    "missing_checks": 0,
+    "listing_count": 1,
+    "is_relisted": false,
+    "pattern": {
+      "categories": [
+        "B 特殊几何图案"
+      ],
+      "confidence": 0.45,
+      "level": "普通",
+      "method": "用户参考稀有皮特征 v1（文字、具象/摄影、黑白图像、虹彩）+ 本地可解释规则，未使用付费视觉 API",
+      "metrics": {
+        "coarse_edge_density": 0.0494,
+        "coarse_entropy": 6.42,
+        "column_jump_ratio": 0.1429,
+        "dominant_color_ratio": 0.1665,
+        "edge_density": 0.0618,
+        "entropy": 6.094,
+        "meaningful_colors": 11.0,
+        "meaningful_hues": 0.0,
+        "nearest_history_hash_distance": 19.0,
+        "row_jump_ratio": 0.1111,
+        "saturation": 0.0751
+      },
+      "ocr_available": true,
+      "ocr_text": "",
+      "perceptual_hash": "fffffffffffffffff001f001e001e001e001c001c00d8000000000000000e000",
+      "reason": "检测到较明显的条纹/几何边界候选；多个大面积色块并存，且没有单一颜色占绝对主导",
+      "reference_match": {
+        "categories": [],
+        "email_eligible": false,
+        "matched": false,
+        "reason": "未命中用户参考稀有皮的主题特征",
+        "score": 0,
+        "source_count": 16,
+        "version": "2026-10-28-user-reference-v2"
+      },
+      "score": 26,
+      "worth_email": false
+    },
+    "status_history": [
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "new",
+        "status": "available"
+      }
+    ]
+  },
+  {
+    "id": "F705_010000652374",
+    "sku": "F705_010000652374",
+    "official_item_number": "010000652374",
+    "model": "F705",
+    "family": "F705",
+    "name": "SECRID X FREITAG",
+    "full_name": "F705 SECRID X FREITAG",
+    "source_key": "F705",
+    "source_url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag",
+    "url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag?v=010000652374",
+    "images": [
+      "https://frtg-product-images.s3.amazonaws.com/010000652374_1-20261215081511.png",
+      "https://frtg-product-images.s3.amazonaws.com/010000652374_2-20261215081513.png"
+    ],
+    "price": 120.0,
+    "currency": "USD",
+    "primary_color": "绿色",
+    "secondary_colors": [],
+    "official_attributes": {
+      "description": null,
+      "design": "未标注",
+      "finish": "未标注",
+      "good_type": null
+    },
+    "first_seen_at": "2026-12-18T14:13:23+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
+    "status": "available",
+    "previous_status": null,
+    "missing_checks": 0,
+    "listing_count": 1,
+    "is_relisted": false,
+    "pattern": {
+      "categories": [
+        "B 特殊几何图案"
+      ],
+      "confidence": 0.45,
+      "level": "普通",
+      "method": "用户参考稀有皮特征 v1（文字、具象/摄影、黑白图像、虹彩）+ 本地可解释规则，未使用付费视觉 API",
+      "metrics": {
+        "coarse_edge_density": 0.0,
+        "coarse_entropy": 5.013,
+        "column_jump_ratio": 0.0159,
+        "dominant_color_ratio": 0.1919,
+        "edge_density": 0.0367,
+        "entropy": 5.203,
+        "meaningful_colors": 11.0,
+        "meaningful_hues": 2.0,
+        "nearest_history_hash_distance": 22.0,
+        "row_jump_ratio": 0.0159,
+        "saturation": 0.5892
+      },
+      "ocr_available": true,
+      "ocr_text": "ee War is i UY ee 4",
+      "perceptual_hash": "000000004002600278037e037f837fe37fffffffffffffffffffffffffff6001",
+      "reason": "多个大面积色块并存，且没有单一颜色占绝对主导",
+      "reference_match": {
+        "categories": [],
+        "email_eligible": false,
+        "matched": false,
+        "reason": "未命中用户参考稀有皮的主题特征",
+        "score": 0,
+        "source_count": 16,
+        "version": "2026-10-28-user-reference-v2"
+      },
+      "score": 12,
+      "worth_email": false
+    },
+    "status_history": [
+      {
+        "at": "2026-12-18T14:13:23+00:00",
+        "reason": "new",
+        "status": "available"
+      }
+    ]
+  },
+  {
+    "id": "F705_010000652473",
+    "sku": "F705_010000652473",
+    "official_item_number": "010000652473",
+    "model": "F705",
+    "family": "F705",
+    "name": "SECRID X FREITAG",
+    "full_name": "F705 SECRID X FREITAG",
+    "source_key": "F705",
+    "source_url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag",
+    "url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag?v=010000652473",
+    "images": [
+      "https://frtg-product-images.s3.amazonaws.com/010000652473_1-20261214164139.png",
+      "https://frtg-product-images.s3.amazonaws.com/010000652473_2-20261214164140.png"
+    ],
+    "price": 120.0,
+    "currency": "USD",
+    "primary_color": "绿色",
+    "secondary_colors": [],
+    "official_attributes": {
+      "description": null,
+      "design": "未标注",
+      "finish": "未标注",
+      "good_type": null
+    },
+    "first_seen_at": "2026-12-18T14:13:23+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
+    "status": "available",
+    "previous_status": null,
+    "missing_checks": 0,
+    "listing_count": 1,
+    "is_relisted": false,
+    "pattern": {
+      "categories": [
+        "B 特殊几何图案"
+      ],
+      "confidence": 0.45,
+      "level": "普通",
+      "method": "用户参考稀有皮特征 v1（文字、具象/摄影、黑白图像、虹彩）+ 本地可解释规则，未使用付费视觉 API",
+      "metrics": {
+        "coarse_edge_density": 0.0,
+        "coarse_entropy": 3.307,
+        "column_jump_ratio": 0.0,
+        "dominant_color_ratio": 0.1118,
+        "edge_density": 0.0325,
+        "entropy": 3.925,
+        "meaningful_colors": 12.0,
+        "meaningful_hues": 1.0,
+        "nearest_history_hash_distance": 45.0,
+        "row_jump_ratio": 0.0,
+        "saturation": 0.6801
+      },
+      "ocr_available": true,
+      "ocr_text": "",
+      "perceptual_hash": "3c003f013b91398038003c3f7e7f7fbf7f8e7fb27ffb7fff7fff7fff7fff6000",
+      "reason": "多个大面积色块并存，且没有单一颜色占绝对主导",
+      "reference_match": {
+        "categories": [],
+        "email_eligible": false,
+        "matched": false,
+        "reason": "未命中用户参考稀有皮的主题特征",
+        "score": 0,
+        "source_count": 16,
+        "version": "2026-10-28-user-reference-v2"
+      },
+      "score": 12,
+      "worth_email": false
+    },
+    "status_history": [
+      {
+        "at": "2026-12-18T14:13:23+00:00",
+        "reason": "new",
+        "status": "available"
+      }
+    ]
+  },
+  {
     "id": "F41_000004400692",
     "sku": "F41_000004400692",
     "official_item_number": "000004400692",
@@ -28,9 +414,9 @@
     },
     "first_seen_at": "2026-12-18T07:28:29+00:00",
     "last_seen_at": "2026-12-18T07:28:29+00:00",
-    "status": "available",
-    "previous_status": null,
-    "missing_checks": 0,
+    "status": "possibly_sold",
+    "previous_status": "available",
+    "missing_checks": 1,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -74,6 +460,11 @@
         "at": "2026-12-18T07:28:29+00:00",
         "reason": "new",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -103,7 +494,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-18T01:51:47+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -183,7 +574,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-18T01:51:47+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -260,7 +651,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-18T01:51:47+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -341,9 +732,9 @@
     },
     "first_seen_at": "2026-12-18T01:51:47+00:00",
     "last_seen_at": "2026-12-18T07:28:17+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -387,6 +778,11 @@
         "at": "2026-12-18T01:51:47+00:00",
         "reason": "new",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:23+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -419,9 +815,9 @@
     },
     "first_seen_at": "2026-12-17T22:37:30+00:00",
     "last_seen_at": "2026-12-18T01:51:59+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -470,6 +866,11 @@
         "at": "2026-12-18T07:28:29+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -501,7 +902,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T22:37:30+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -668,9 +1069,9 @@
     },
     "first_seen_at": "2026-12-17T22:37:30+00:00",
     "last_seen_at": "2026-12-18T07:28:29+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -714,6 +1115,11 @@
         "at": "2026-12-17T22:37:30+00:00",
         "reason": "new",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -746,9 +1152,9 @@
     },
     "first_seen_at": "2026-12-17T22:37:30+00:00",
     "last_seen_at": "2026-12-18T01:51:59+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -797,6 +1203,11 @@
         "at": "2026-12-18T07:28:29+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -829,9 +1240,9 @@
     },
     "first_seen_at": "2026-12-17T22:37:30+00:00",
     "last_seen_at": "2026-12-18T01:51:59+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -884,6 +1295,11 @@
         "at": "2026-12-18T07:28:29+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -916,9 +1332,9 @@
     },
     "first_seen_at": "2026-12-17T22:37:30+00:00",
     "last_seen_at": "2026-12-18T01:51:59+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -971,6 +1387,11 @@
         "at": "2026-12-18T07:28:29+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -1002,7 +1423,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T22:37:30+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -1173,9 +1594,9 @@
     },
     "first_seen_at": "2026-12-17T22:37:30+00:00",
     "last_seen_at": "2026-12-18T07:28:29+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -1219,6 +1640,11 @@
         "at": "2026-12-17T22:37:30+00:00",
         "reason": "new",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -1339,9 +1765,9 @@
     },
     "first_seen_at": "2026-12-17T22:37:30+00:00",
     "last_seen_at": "2026-12-18T07:28:29+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -1385,6 +1811,11 @@
         "at": "2026-12-17T22:37:30+00:00",
         "reason": "new",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -1772,9 +2203,9 @@
     },
     "first_seen_at": "2026-12-17T22:37:30+00:00",
     "last_seen_at": "2026-12-18T01:51:59+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -1823,6 +2254,11 @@
         "at": "2026-12-18T07:28:29+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -1855,9 +2291,9 @@
     },
     "first_seen_at": "2026-12-17T22:37:30+00:00",
     "last_seen_at": "2026-12-18T01:51:59+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -1906,6 +2342,11 @@
         "at": "2026-12-18T07:28:29+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -1938,9 +2379,9 @@
     },
     "first_seen_at": "2026-12-17T22:37:30+00:00",
     "last_seen_at": "2026-12-18T01:51:59+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -1989,6 +2430,11 @@
         "at": "2026-12-18T07:28:29+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -2020,7 +2466,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T22:37:30+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -2370,7 +2816,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:10+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -2447,9 +2893,9 @@
     },
     "first_seen_at": "2026-12-17T18:45:10+00:00",
     "last_seen_at": "2026-12-18T07:28:17+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -2497,6 +2943,11 @@
         "at": "2026-12-17T18:45:10+00:00",
         "reason": "new",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:23+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -2529,9 +2980,9 @@
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
     "last_seen_at": "2026-12-18T07:28:14+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -2575,6 +3026,11 @@
         "at": "2026-12-17T18:45:07+00:00",
         "reason": "new",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:20+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -2606,7 +3062,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -2684,7 +3140,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -2850,7 +3306,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -2928,7 +3384,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -3006,7 +3462,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -3084,7 +3540,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -3162,7 +3618,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -3240,7 +3696,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -3322,7 +3778,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -3400,7 +3856,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -3482,7 +3938,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -3560,7 +4016,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -3643,9 +4099,9 @@
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
     "last_seen_at": "2026-12-18T07:28:14+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -3689,6 +4145,11 @@
         "at": "2026-12-17T18:45:07+00:00",
         "reason": "new",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:20+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -3720,7 +4181,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -3798,7 +4259,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T18:45:07+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -3874,7 +4335,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T13:53:05+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -4484,7 +4945,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T06:45:56+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -4660,7 +5121,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T06:45:56+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -5281,12 +5742,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T00:40:11+00:00",
-    "last_seen_at": "2026-12-17T00:40:11+00:00",
-    "status": "sold",
-    "previous_status": "possibly_sold",
-    "missing_checks": 2,
-    "listing_count": 1,
-    "is_relisted": false,
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
+    "status": "available",
+    "previous_status": "sold",
+    "missing_checks": 0,
+    "listing_count": 2,
+    "is_relisted": true,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -5303,7 +5764,7 @@
         "entropy": 6.345,
         "meaningful_colors": 12.0,
         "meaningful_hues": 0.0,
-        "nearest_history_hash_distance": 4.0,
+        "nearest_history_hash_distance": 0.0,
         "row_jump_ratio": 0.1429,
         "saturation": 0.0619
       },
@@ -5338,6 +5799,11 @@
         "at": "2026-12-17T13:53:16+00:00",
         "reason": "two_valid_checks",
         "status": "sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "relisted",
+        "status": "available"
       }
     ]
   },
@@ -5457,12 +5923,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T00:40:11+00:00",
-    "last_seen_at": "2026-12-17T00:40:11+00:00",
-    "status": "sold",
-    "previous_status": "possibly_sold",
-    "missing_checks": 2,
-    "listing_count": 1,
-    "is_relisted": false,
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
+    "status": "available",
+    "previous_status": "sold",
+    "missing_checks": 0,
+    "listing_count": 2,
+    "is_relisted": true,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -5479,7 +5945,7 @@
         "entropy": 7.006,
         "meaningful_colors": 12.0,
         "meaningful_hues": 1.0,
-        "nearest_history_hash_distance": 7.0,
+        "nearest_history_hash_distance": 0.0,
         "row_jump_ratio": 0.1587,
         "saturation": 0.2462
       },
@@ -5514,6 +5980,11 @@
         "at": "2026-12-17T13:53:16+00:00",
         "reason": "two_valid_checks",
         "status": "sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "relisted",
+        "status": "available"
       }
     ]
   },
@@ -5721,12 +6192,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T00:40:11+00:00",
-    "last_seen_at": "2026-12-17T00:40:11+00:00",
-    "status": "sold",
-    "previous_status": "possibly_sold",
-    "missing_checks": 2,
-    "listing_count": 1,
-    "is_relisted": false,
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
+    "status": "available",
+    "previous_status": "sold",
+    "missing_checks": 0,
+    "listing_count": 2,
+    "is_relisted": true,
     "pattern": {
       "categories": [
         "A 文字与印刷标志",
@@ -5746,7 +6217,7 @@
         "entropy": 6.665,
         "meaningful_colors": 9.0,
         "meaningful_hues": 3.0,
-        "nearest_history_hash_distance": 20.0,
+        "nearest_history_hash_distance": 0.0,
         "row_jump_ratio": 0.0952,
         "saturation": 0.3551
       },
@@ -5784,6 +6255,11 @@
         "at": "2026-12-17T13:53:16+00:00",
         "reason": "two_valid_checks",
         "status": "sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "relisted",
+        "status": "available"
       }
     ]
   },
@@ -5816,9 +6292,9 @@
     },
     "first_seen_at": "2026-12-17T00:40:08+00:00",
     "last_seen_at": "2026-12-18T07:28:26+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -5862,6 +6338,11 @@
         "at": "2026-12-17T00:40:08+00:00",
         "reason": "new",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:31+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -5893,7 +6374,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T00:40:08+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -5972,9 +6453,9 @@
     },
     "first_seen_at": "2026-12-17T00:40:03+00:00",
     "last_seen_at": "2026-12-18T07:28:20+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -6018,6 +6499,11 @@
         "at": "2026-12-17T00:40:03+00:00",
         "reason": "new",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -6050,9 +6536,9 @@
     },
     "first_seen_at": "2026-12-17T00:40:03+00:00",
     "last_seen_at": "2026-12-18T07:28:20+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -6100,6 +6586,11 @@
         "at": "2026-12-17T00:40:03+00:00",
         "reason": "new",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -6130,9 +6621,9 @@
     },
     "first_seen_at": "2026-12-17T00:40:01+00:00",
     "last_seen_at": "2026-12-18T01:51:47+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -6185,6 +6676,11 @@
         "at": "2026-12-18T07:28:17+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:23+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -6214,7 +6710,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T00:40:01+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -6380,7 +6876,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-17T00:40:01+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -6734,12 +7230,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-16T18:30:43+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 2,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -6827,12 +7323,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-16T18:30:43+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 2,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -6920,12 +7416,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-16T18:30:43+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 2,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "A 文字与印刷标志",
@@ -7017,12 +7513,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-16T18:30:43+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 2,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -7110,12 +7606,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-16T18:30:43+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 2,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "A 文字与印刷标志",
@@ -7294,9 +7790,9 @@
     },
     "first_seen_at": "2026-12-16T18:30:33+00:00",
     "last_seen_at": "2026-12-18T01:51:47+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 1,
     "is_relisted": false,
     "pattern": {
@@ -7345,6 +7841,11 @@
         "at": "2026-12-18T07:28:17+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:23+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -8086,7 +8587,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-16T18:30:30+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -9048,12 +9549,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-16T07:33:52+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 2,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -9513,9 +10014,9 @@
     },
     "first_seen_at": "2026-12-16T07:33:52+00:00",
     "last_seen_at": "2026-12-18T01:51:59+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 2,
     "is_relisted": true,
     "pattern": {
@@ -9579,6 +10080,11 @@
         "at": "2026-12-18T07:28:29+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -9610,7 +10116,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-16T07:33:52+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -9792,9 +10298,9 @@
     },
     "first_seen_at": "2026-12-16T07:33:52+00:00",
     "last_seen_at": "2026-12-18T01:51:59+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 2,
     "is_relisted": true,
     "pattern": {
@@ -9862,6 +10368,11 @@
         "at": "2026-12-18T07:28:29+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -9981,7 +10492,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-16T07:33:49+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -10147,7 +10658,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-16T07:33:49+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -11029,7 +11540,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-16T07:33:38+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -11389,12 +11900,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-16T07:33:38+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 2,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -12242,9 +12753,9 @@
     },
     "first_seen_at": "2026-12-15T15:51:30+00:00",
     "last_seen_at": "2026-12-18T01:51:59+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 2,
     "is_relisted": false,
     "pattern": {
@@ -12322,6 +12833,11 @@
         "at": "2026-12-18T07:28:29+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -12842,7 +13358,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-15T15:51:28+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -12924,7 +13440,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-15T15:51:28+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -13090,7 +13606,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-15T15:51:22+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -13183,7 +13699,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-15T15:51:22+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -13276,7 +13792,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-15T15:51:22+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -13633,12 +14149,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-15T15:51:17+00:00",
-    "last_seen_at": "2026-12-17T13:53:02+00:00",
-    "status": "sold",
-    "previous_status": "possibly_sold",
-    "missing_checks": 2,
-    "listing_count": 2,
-    "is_relisted": false,
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
+    "status": "available",
+    "previous_status": "sold",
+    "missing_checks": 0,
+    "listing_count": 3,
+    "is_relisted": true,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -13705,6 +14221,11 @@
         "at": "2026-12-17T22:37:17+00:00",
         "reason": "two_valid_checks",
         "status": "sold"
+      },
+      {
+        "at": "2026-12-18T14:13:20+00:00",
+        "reason": "relisted",
+        "status": "available"
       }
     ]
   },
@@ -13736,12 +14257,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-15T15:51:17+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 3,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -13844,12 +14365,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-15T15:51:17+00:00",
-    "last_seen_at": "2026-12-17T13:53:02+00:00",
-    "status": "sold",
-    "previous_status": "possibly_sold",
-    "missing_checks": 2,
-    "listing_count": 1,
-    "is_relisted": false,
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
+    "status": "available",
+    "previous_status": "sold",
+    "missing_checks": 0,
+    "listing_count": 2,
+    "is_relisted": true,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -13866,7 +14387,7 @@
         "entropy": 5.781,
         "meaningful_colors": 12.0,
         "meaningful_hues": 2.0,
-        "nearest_history_hash_distance": 26.0,
+        "nearest_history_hash_distance": 0.0,
         "row_jump_ratio": 0.0635,
         "saturation": 0.7277
       },
@@ -13911,6 +14432,11 @@
         "at": "2026-12-17T22:37:17+00:00",
         "reason": "two_valid_checks",
         "status": "sold"
+      },
+      {
+        "at": "2026-12-18T14:13:20+00:00",
+        "reason": "relisted",
+        "status": "available"
       }
     ]
   },
@@ -14129,9 +14655,9 @@
     },
     "first_seen_at": "2026-12-14T21:49:35+00:00",
     "last_seen_at": "2026-12-18T07:28:29+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 3,
     "is_relisted": false,
     "pattern": {
@@ -14209,6 +14735,11 @@
         "at": "2026-12-18T01:51:59+00:00",
         "reason": "relisted",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -14420,12 +14951,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-14T21:49:35+00:00",
-    "last_seen_at": "2026-12-17T00:40:11+00:00",
-    "status": "sold",
-    "previous_status": "possibly_sold",
-    "missing_checks": 2,
-    "listing_count": 2,
-    "is_relisted": false,
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
+    "status": "available",
+    "previous_status": "sold",
+    "missing_checks": 0,
+    "listing_count": 3,
+    "is_relisted": true,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -14492,6 +15023,11 @@
         "at": "2026-12-17T13:53:16+00:00",
         "reason": "two_valid_checks",
         "status": "sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "relisted",
+        "status": "available"
       }
     ]
   },
@@ -15515,12 +16051,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-14T21:49:35+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 3,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -16256,9 +16792,9 @@
     },
     "first_seen_at": "2026-12-14T21:49:25+00:00",
     "last_seen_at": "2026-12-18T01:51:50+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 2,
     "is_relisted": false,
     "pattern": {
@@ -16322,6 +16858,11 @@
         "at": "2026-12-18T07:28:20+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -16353,7 +16894,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-14T21:49:25+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -20146,7 +20687,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-14T04:49:10+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -20313,9 +20854,9 @@
     },
     "first_seen_at": "2026-12-14T04:49:06+00:00",
     "last_seen_at": "2026-12-18T01:51:50+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 2,
     "is_relisted": false,
     "pattern": {
@@ -20379,6 +20920,11 @@
         "at": "2026-12-18T07:28:20+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -20410,12 +20956,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-14T04:49:06+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 2,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -20513,12 +21059,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-14T04:49:06+00:00",
-    "last_seen_at": "2026-12-17T06:45:48+00:00",
-    "status": "sold",
-    "previous_status": "possibly_sold",
-    "missing_checks": 2,
-    "listing_count": 1,
-    "is_relisted": false,
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
+    "status": "available",
+    "previous_status": "sold",
+    "missing_checks": 0,
+    "listing_count": 2,
+    "is_relisted": true,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -20535,7 +21081,7 @@
         "entropy": 6.389,
         "meaningful_colors": 10.0,
         "meaningful_hues": 1.0,
-        "nearest_history_hash_distance": 26.0,
+        "nearest_history_hash_distance": 0.0,
         "row_jump_ratio": 0.0794,
         "saturation": 0.1879
       },
@@ -20580,6 +21126,11 @@
         "at": "2026-12-17T18:45:13+00:00",
         "reason": "two_valid_checks",
         "status": "sold"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "relisted",
+        "status": "available"
       }
     ]
   },
@@ -20611,12 +21162,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-14T04:49:06+00:00",
-    "last_seen_at": "2026-12-17T00:40:03+00:00",
-    "status": "sold",
-    "previous_status": "possibly_sold",
-    "missing_checks": 2,
-    "listing_count": 1,
-    "is_relisted": false,
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
+    "status": "available",
+    "previous_status": "sold",
+    "missing_checks": 0,
+    "listing_count": 2,
+    "is_relisted": true,
     "pattern": {
       "categories": [
         "A 文字与印刷标志",
@@ -20635,7 +21186,7 @@
         "entropy": 6.66,
         "meaningful_colors": 9.0,
         "meaningful_hues": 2.0,
-        "nearest_history_hash_distance": 25.0,
+        "nearest_history_hash_distance": 0.0,
         "row_jump_ratio": 0.0317,
         "saturation": 0.4195
       },
@@ -20682,6 +21233,11 @@
         "at": "2026-12-17T13:53:08+00:00",
         "reason": "two_valid_checks",
         "status": "sold"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "relisted",
+        "status": "available"
       }
     ]
   },
@@ -21521,7 +22077,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-13T13:58:39+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -22717,7 +23273,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-13T13:58:29+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -23820,9 +24376,9 @@
     },
     "first_seen_at": "2026-12-13T00:43:57+00:00",
     "last_seen_at": "2026-12-18T07:28:29+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 2,
     "is_relisted": false,
     "pattern": {
@@ -23901,6 +24457,11 @@
         "at": "2026-12-18T01:51:59+00:00",
         "reason": "returned_before_confirmation",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -24432,12 +24993,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-13T00:43:57+00:00",
-    "last_seen_at": "2026-12-17T00:40:11+00:00",
-    "status": "sold",
-    "previous_status": "possibly_sold",
-    "missing_checks": 2,
-    "listing_count": 2,
-    "is_relisted": false,
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
+    "status": "available",
+    "previous_status": "sold",
+    "missing_checks": 0,
+    "listing_count": 3,
+    "is_relisted": true,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -24504,6 +25065,11 @@
         "at": "2026-12-17T13:53:16+00:00",
         "reason": "two_valid_checks",
         "status": "sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "relisted",
+        "status": "available"
       }
     ]
   },
@@ -24814,9 +25380,9 @@
     },
     "first_seen_at": "2026-12-13T00:43:49+00:00",
     "last_seen_at": "2026-12-18T07:28:20+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 2,
     "is_relisted": false,
     "pattern": {
@@ -24885,6 +25451,11 @@
         "at": "2026-12-17T06:45:48+00:00",
         "reason": "relisted",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -25012,7 +25583,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-13T00:43:46+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -25103,7 +25674,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-13T00:43:46+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -25728,7 +26299,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-13T00:43:43+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -26672,7 +27243,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-12T08:53:29+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -26764,7 +27335,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-12T08:53:29+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -27212,9 +27783,9 @@
     },
     "first_seen_at": "2026-12-11T17:19:03+00:00",
     "last_seen_at": "2026-12-18T01:51:47+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 2,
     "is_relisted": false,
     "pattern": {
@@ -27278,6 +27849,11 @@
         "at": "2026-12-18T07:28:17+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:23+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -27393,7 +27969,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-11T17:19:03+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -30272,9 +30848,9 @@
     },
     "first_seen_at": "2026-12-11T01:45:29+00:00",
     "last_seen_at": "2026-12-18T07:28:14+00:00",
-    "status": "available",
-    "previous_status": "sold",
-    "missing_checks": 0,
+    "status": "possibly_sold",
+    "previous_status": "available",
+    "missing_checks": 1,
     "listing_count": 3,
     "is_relisted": true,
     "pattern": {
@@ -30358,6 +30934,11 @@
         "at": "2026-12-18T07:28:14+00:00",
         "reason": "relisted",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:20+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -32929,11 +33510,11 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-09T19:12:22+00:00",
-    "last_seen_at": "2026-12-17T00:40:11+00:00",
-    "status": "sold",
-    "previous_status": "possibly_sold",
-    "missing_checks": 2,
-    "listing_count": 3,
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
+    "status": "available",
+    "previous_status": "sold",
+    "missing_checks": 0,
+    "listing_count": 4,
     "is_relisted": true,
     "pattern": {
       "categories": [
@@ -33026,6 +33607,11 @@
         "at": "2026-12-17T13:53:16+00:00",
         "reason": "two_valid_checks",
         "status": "sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "relisted",
+        "status": "available"
       }
     ]
   },
@@ -33467,12 +34053,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-09T19:12:22+00:00",
-    "last_seen_at": "2026-12-17T00:40:11+00:00",
-    "status": "sold",
-    "previous_status": "possibly_sold",
-    "missing_checks": 2,
-    "listing_count": 3,
-    "is_relisted": false,
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
+    "status": "available",
+    "previous_status": "sold",
+    "missing_checks": 0,
+    "listing_count": 4,
+    "is_relisted": true,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -33554,6 +34140,11 @@
         "at": "2026-12-17T13:53:16+00:00",
         "reason": "two_valid_checks",
         "status": "sold"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "relisted",
+        "status": "available"
       }
     ]
   },
@@ -35811,9 +36402,9 @@
     },
     "first_seen_at": "2026-12-08T21:00:15+00:00",
     "last_seen_at": "2026-12-18T07:28:29+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 4,
     "is_relisted": false,
     "pattern": {
@@ -35906,6 +36497,11 @@
         "at": "2026-12-18T01:51:59+00:00",
         "reason": "relisted",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:34+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -36518,7 +37114,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-08T21:00:06+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -36746,7 +37342,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-08T21:00:03+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -37427,9 +38023,9 @@
     },
     "first_seen_at": "2026-12-08T20:59:59+00:00",
     "last_seen_at": "2026-12-18T01:51:44+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 3,
     "is_relisted": false,
     "pattern": {
@@ -37508,6 +38104,11 @@
         "at": "2026-12-18T07:28:14+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:20+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -37917,9 +38518,9 @@
     },
     "first_seen_at": "2026-12-08T20:59:59+00:00",
     "last_seen_at": "2026-12-18T01:51:44+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 3,
     "is_relisted": false,
     "pattern": {
@@ -38018,6 +38619,11 @@
         "at": "2026-12-18T07:28:14+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:20+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -39230,7 +39836,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-07T23:55:17+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -39752,7 +40358,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-07T23:55:17+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -40007,7 +40613,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-07T23:55:17+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -40086,7 +40692,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-07T23:55:17+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -40428,7 +41034,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-07T23:55:17+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -40825,12 +41431,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-07T23:55:12+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 3,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -41252,9 +41858,9 @@
     },
     "first_seen_at": "2026-12-07T23:55:12+00:00",
     "last_seen_at": "2026-12-18T07:28:20+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 4,
     "is_relisted": false,
     "pattern": {
@@ -41353,6 +41959,11 @@
         "at": "2026-12-17T06:45:48+00:00",
         "reason": "relisted",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -41868,7 +42479,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-07T23:55:09+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -45684,7 +46295,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-07T01:21:58+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -45850,7 +46461,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-07T01:21:58+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -46031,12 +46642,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-07T01:21:47+00:00",
-    "last_seen_at": "2026-12-17T13:53:02+00:00",
-    "status": "sold",
-    "previous_status": "possibly_sold",
-    "missing_checks": 2,
-    "listing_count": 2,
-    "is_relisted": false,
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
+    "status": "available",
+    "previous_status": "sold",
+    "missing_checks": 0,
+    "listing_count": 3,
+    "is_relisted": true,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -46103,6 +46714,11 @@
         "at": "2026-12-17T22:37:17+00:00",
         "reason": "two_valid_checks",
         "status": "sold"
+      },
+      {
+        "at": "2026-12-18T14:13:20+00:00",
+        "reason": "relisted",
+        "status": "available"
       }
     ]
   },
@@ -47019,7 +47635,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-06T19:26:06+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -51547,7 +52163,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-05T13:54:58+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -51635,7 +52251,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-05T13:54:52+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -54876,12 +55492,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-04T16:14:43+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 2,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -54969,7 +55585,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-04T16:14:43+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -56980,7 +57596,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-04T16:14:32+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -59480,7 +60096,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-04T07:27:48+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -62165,7 +62781,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-03T11:50:00+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -62258,7 +62874,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-03T11:50:00+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -62625,7 +63241,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-03T11:49:53+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -65657,12 +66273,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-02T09:13:25+00:00",
-    "last_seen_at": "2026-12-17T06:45:48+00:00",
-    "status": "sold",
-    "previous_status": "possibly_sold",
-    "missing_checks": 2,
-    "listing_count": 4,
-    "is_relisted": false,
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
+    "status": "available",
+    "previous_status": "sold",
+    "missing_checks": 0,
+    "listing_count": 5,
+    "is_relisted": true,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -65789,6 +66405,11 @@
         "at": "2026-12-17T18:45:13+00:00",
         "reason": "two_valid_checks",
         "status": "sold"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "relisted",
+        "status": "available"
       }
     ]
   },
@@ -65918,7 +66539,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-12-02T09:13:25+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -68335,9 +68956,9 @@
     },
     "first_seen_at": "2026-12-01T11:19:42+00:00",
     "last_seen_at": "2026-12-18T01:51:44+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 4,
     "is_relisted": false,
     "pattern": {
@@ -68431,6 +69052,11 @@
         "at": "2026-12-18T07:28:14+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:20+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -71591,7 +72217,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-11-30T00:34:14+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -72751,7 +73377,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-11-29T18:23:28+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -78443,10 +79069,10 @@
       "good_type": null
     },
     "first_seen_at": "2026-11-27T21:44:24+00:00",
-    "last_seen_at": "2026-12-18T01:51:56+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
+    "status": "available",
+    "previous_status": "possibly_sold",
+    "missing_checks": 0,
     "listing_count": 2,
     "is_relisted": false,
     "pattern": {
@@ -78520,6 +79146,11 @@
         "at": "2026-12-18T07:28:26+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:31+00:00",
+        "reason": "returned_before_confirmation",
+        "status": "available"
       }
     ]
   },
@@ -83929,12 +84560,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-11-26T02:57:19+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 6,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -86465,9 +87096,9 @@
     },
     "first_seen_at": "2026-11-25T10:50:33+00:00",
     "last_seen_at": "2026-12-18T01:51:56+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 3,
     "is_relisted": false,
     "pattern": {
@@ -86556,6 +87187,11 @@
         "at": "2026-12-18T07:28:26+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:31+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -87508,12 +88144,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-11-25T01:58:08+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 8,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -91506,7 +92142,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-11-23T22:25:43+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -101789,7 +102425,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-11-21T21:16:41+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -124365,9 +125001,9 @@
     },
     "first_seen_at": "2026-11-18T16:48:22+00:00",
     "last_seen_at": "2026-12-18T01:51:50+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 7,
     "is_relisted": false,
     "pattern": {
@@ -124536,6 +125172,11 @@
         "at": "2026-12-18T07:28:20+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -124729,12 +125370,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-11-18T16:48:22+00:00",
-    "last_seen_at": "2026-12-17T06:45:48+00:00",
-    "status": "sold",
-    "previous_status": "possibly_sold",
-    "missing_checks": 2,
-    "listing_count": 8,
-    "is_relisted": false,
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
+    "status": "available",
+    "previous_status": "sold",
+    "missing_checks": 0,
+    "listing_count": 9,
+    "is_relisted": true,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -124931,6 +125572,11 @@
         "at": "2026-12-17T18:45:13+00:00",
         "reason": "two_valid_checks",
         "status": "sold"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "relisted",
+        "status": "available"
       }
     ]
   },
@@ -139252,9 +139898,9 @@
     },
     "first_seen_at": "2026-11-12T20:12:03+00:00",
     "last_seen_at": "2026-12-18T01:51:44+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 6,
     "is_relisted": false,
     "pattern": {
@@ -139422,6 +140068,11 @@
         "at": "2026-12-18T07:28:14+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:20+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -142501,7 +143152,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-11-10T21:33:17+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -143756,12 +144407,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-11-10T15:55:00+00:00",
-    "last_seen_at": "2026-12-18T07:28:29+00:00",
+    "last_seen_at": "2026-12-18T14:13:34+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 8,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -146186,9 +146837,9 @@
     },
     "first_seen_at": "2026-11-10T07:52:04+00:00",
     "last_seen_at": "2026-12-18T01:51:47+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 8,
     "is_relisted": false,
     "pattern": {
@@ -146352,6 +147003,11 @@
         "at": "2026-12-18T07:28:17+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:23+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -150281,12 +150937,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-11-10T00:46:09+00:00",
-    "last_seen_at": "2026-12-18T07:28:26+00:00",
+    "last_seen_at": "2026-12-18T14:13:31+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 2,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "A 文字与印刷标志",
@@ -176179,12 +176835,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-10-30T09:14:22+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 10,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -182480,12 +183136,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-10-28T15:35:52+00:00",
-    "last_seen_at": "2026-12-18T07:28:14+00:00",
+    "last_seen_at": "2026-12-18T14:13:20+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 9,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "A 文字与印刷标志",
@@ -194375,7 +195031,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-10-27T13:03:42+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -195337,9 +195993,9 @@
     },
     "first_seen_at": "2026-10-27T13:03:42+00:00",
     "last_seen_at": "2026-12-18T07:28:20+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 12,
     "is_relisted": false,
     "pattern": {
@@ -195578,6 +196234,11 @@
         "at": "2026-12-17T00:40:03+00:00",
         "reason": "relisted",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -195609,12 +196270,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-10-27T13:03:42+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 11,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -196809,7 +197470,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-10-27T13:03:42+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -197073,9 +197734,9 @@
     },
     "first_seen_at": "2026-10-27T13:03:42+00:00",
     "last_seen_at": "2026-12-18T01:51:50+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 15,
     "is_relisted": false,
     "pattern": {
@@ -197348,6 +198009,11 @@
         "at": "2026-12-18T07:28:20+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -198054,7 +198720,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-10-27T13:03:42+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -198323,9 +198989,9 @@
     },
     "first_seen_at": "2026-10-27T13:03:42+00:00",
     "last_seen_at": "2026-12-18T01:51:50+00:00",
-    "status": "possibly_sold",
-    "previous_status": "available",
-    "missing_checks": 1,
+    "status": "sold",
+    "previous_status": "possibly_sold",
+    "missing_checks": 2,
     "listing_count": 10,
     "is_relisted": false,
     "pattern": {
@@ -198539,6 +199205,11 @@
         "at": "2026-12-18T07:28:20+00:00",
         "reason": "first_missing_check",
         "status": "possibly_sold"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "two_valid_checks",
+        "status": "sold"
       }
     ]
   },
@@ -199056,7 +199727,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-10-27T13:03:42+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -199355,9 +200026,9 @@
     },
     "first_seen_at": "2026-10-27T13:03:42+00:00",
     "last_seen_at": "2026-12-18T07:28:20+00:00",
-    "status": "available",
+    "status": "possibly_sold",
     "previous_status": "available",
-    "missing_checks": 0,
+    "missing_checks": 1,
     "listing_count": 7,
     "is_relisted": false,
     "pattern": {
@@ -199525,6 +200196,11 @@
         "at": "2026-12-17T06:45:48+00:00",
         "reason": "relisted",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -199556,7 +200232,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-10-27T13:03:42+00:00",
-    "last_seen_at": "2026-12-18T07:28:20+00:00",
+    "last_seen_at": "2026-12-18T14:13:26+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -200864,9 +201540,9 @@
     },
     "first_seen_at": "2026-10-27T13:03:42+00:00",
     "last_seen_at": "2026-12-18T07:28:20+00:00",
-    "status": "available",
-    "previous_status": "sold",
-    "missing_checks": 0,
+    "status": "possibly_sold",
+    "previous_status": "available",
+    "missing_checks": 1,
     "listing_count": 3,
     "is_relisted": true,
     "pattern": {
@@ -200940,6 +201616,11 @@
         "at": "2026-12-18T07:28:20+00:00",
         "reason": "relisted",
         "status": "available"
+      },
+      {
+        "at": "2026-12-18T14:13:26+00:00",
+        "reason": "first_missing_check",
+        "status": "possibly_sold"
       }
     ]
   },
@@ -201930,12 +202611,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-10-27T13:03:39+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 4,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -203236,12 +203917,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-10-27T13:03:39+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 9,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
@@ -204111,7 +204792,7 @@
       "good_type": null
     },
     "first_seen_at": "2026-10-27T13:03:39+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
     "previous_status": "available",
     "missing_checks": 0,
@@ -204308,12 +204989,12 @@
       "good_type": null
     },
     "first_seen_at": "2026-10-27T13:03:39+00:00",
-    "last_seen_at": "2026-12-18T07:28:17+00:00",
+    "last_seen_at": "2026-12-18T14:13:23+00:00",
     "status": "available",
-    "previous_status": "sold",
+    "previous_status": "available",
     "missing_checks": 0,
     "listing_count": 10,
-    "is_relisted": true,
+    "is_relisted": false,
     "pattern": {
       "categories": [
         "B 特殊几何图案"
