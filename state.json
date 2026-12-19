@@ -67931,19 +67931,147 @@
       "product_id": "RF640-07_010000539525",
       "source_key": "RF640",
       "type": "relisted"
+    },
+    {
+      "bark": {
+        "attempts": 1,
+        "prepared_at": "2026-12-19T20:42:00+00:00",
+        "status": "sending"
+      },
+      "detected_at": "2026-12-19T20:40:38+00:00",
+      "email": {
+        "attempts": 0,
+        "status": "pending"
+      },
+      "id": "F171_000004433246:new:1",
+      "product_id": "F171_000004433246",
+      "source_key": "F171",
+      "type": "new"
+    },
+    {
+      "bark": {
+        "attempts": 1,
+        "prepared_at": "2026-12-19T20:42:00+00:00",
+        "status": "sending"
+      },
+      "detected_at": "2026-12-19T20:40:38+00:00",
+      "email": {
+        "attempts": 0,
+        "status": "pending"
+      },
+      "id": "F171_000004385079:new:1",
+      "product_id": "F171_000004385079",
+      "source_key": "F171",
+      "type": "new"
+    },
+    {
+      "bark": {
+        "attempts": 1,
+        "prepared_at": "2026-12-19T20:42:00+00:00",
+        "status": "sending"
+      },
+      "detected_at": "2026-12-19T20:40:38+00:00",
+      "email": {
+        "attempts": 0,
+        "status": "pending"
+      },
+      "id": "F171_000004393596:relisted:2",
+      "product_id": "F171_000004393596",
+      "source_key": "F171",
+      "type": "relisted"
+    },
+    {
+      "bark": {
+        "attempts": 1,
+        "prepared_at": "2026-12-19T20:42:00+00:00",
+        "status": "sending"
+      },
+      "detected_at": "2026-12-19T20:40:38+00:00",
+      "email": {
+        "attempts": 0,
+        "status": "pending"
+      },
+      "id": "F171_000004394256:new:1",
+      "product_id": "F171_000004394256",
+      "source_key": "F171",
+      "type": "new"
+    },
+    {
+      "bark": {
+        "attempts": 1,
+        "prepared_at": "2026-12-19T20:42:00+00:00",
+        "status": "sending"
+      },
+      "detected_at": "2026-12-19T20:40:52+00:00",
+      "email": {
+        "attempts": 0,
+        "status": "pending"
+      },
+      "id": "F41_000004386947:relisted:3",
+      "product_id": "F41_000004386947",
+      "source_key": "F41",
+      "type": "relisted"
+    },
+    {
+      "bark": {
+        "attempts": 1,
+        "prepared_at": "2026-12-19T20:42:00+00:00",
+        "status": "sending"
+      },
+      "detected_at": "2026-12-19T20:40:52+00:00",
+      "email": {
+        "attempts": 0,
+        "status": "pending"
+      },
+      "id": "F41_000004361293:relisted:8",
+      "product_id": "F41_000004361293",
+      "source_key": "F41",
+      "type": "relisted"
+    },
+    {
+      "bark": {
+        "attempts": 1,
+        "prepared_at": "2026-12-19T20:42:00+00:00",
+        "status": "sending"
+      },
+      "detected_at": "2026-12-19T20:40:52+00:00",
+      "email": {
+        "attempts": 0,
+        "status": "pending"
+      },
+      "id": "F41_000004398543:relisted:2",
+      "product_id": "F41_000004398543",
+      "source_key": "F41",
+      "type": "relisted"
+    },
+    {
+      "bark": {
+        "attempts": 1,
+        "prepared_at": "2026-12-19T20:42:00+00:00",
+        "status": "sending"
+      },
+      "detected_at": "2026-12-19T20:40:52+00:00",
+      "email": {
+        "attempts": 0,
+        "status": "pending"
+      },
+      "id": "F41_000004408543:relisted:2",
+      "product_id": "F41_000004408543",
+      "source_key": "F41",
+      "type": "relisted"
     }
   ],
   "initialized_at": "2026-10-27T13:03:35+00:00",
-  "last_attempt_at": "2026-12-19T17:44:52+00:00",
+  "last_attempt_at": "2026-12-19T20:40:37+00:00",
   "last_error": "F52-X: 官方商品页返回 404；仅记录源不可用，不视为售罄；F201-X: 官方商品页返回 404；仅记录源不可用，不视为售罄；F07-X: 官方商品页返回 404；仅记录源不可用，不视为售罄；F08-X: 官方商品页返回 404；仅记录源不可用，不视为售罄；F729: 官方商品页返回 404；仅记录源不可用，不视为售罄；RF533: 官方商品页返回 404；仅记录源不可用，不视为售罄；RF555: 官方商品页返回 404；仅记录源不可用，不视为售罄；F558: 页面没有 allVariants 商品库存列表；F560: 官方商品页返回 404；仅记录源不可用，不视为售罄；F600: 官方商品页返回 404；仅记录源不可用，不视为售罄；F660: 页面没有 allVariants 商品库存列表；F733: 官方商品页返回 404；仅记录源不可用，不视为售罄；RF725: 官方商品页返回 404；仅记录源不可用，不视为售罄",
   "last_full_success_at": "2026-11-30T00:35:54+00:00",
-  "last_success_at": "2026-12-19T17:46:33+00:00",
+  "last_success_at": "2026-12-19T20:42:00+00:00",
   "models": {
     "F07-X": {
       "anomaly_streak": 0,
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:14+00:00",
+      "last_checked_at": "2026-12-19T20:41:00+00:00",
       "last_error": "官方商品页返回 404；仅记录源不可用，不视为售罄",
       "last_page_f_number": "F07-X",
       "last_status_code": 404,
@@ -67953,9 +68081,9 @@
     },
     "F08-X": {
       "anomaly_streak": 0,
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:17+00:00",
+      "last_checked_at": "2026-12-19T20:41:02+00:00",
       "last_error": "官方商品页返回 404；仅记录源不可用，不视为售罄",
       "last_page_f_number": "F08-X",
       "last_status_code": 404,
@@ -67967,11 +68095,11 @@
       "anomaly_streak": 0,
       "consecutive_failures": 0,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:44:59+00:00",
+      "last_checked_at": "2026-12-19T20:40:43+00:00",
       "last_error": null,
       "last_page_f_number": "F141",
       "last_status_code": 200,
-      "last_success_at": "2026-12-19T17:44:59+00:00",
+      "last_success_at": "2026-12-19T20:40:43+00:00",
       "last_valid_count": 24,
       "source_url": "https://freitag.ch/en_US/products/f141-beryl"
     },
@@ -67979,19 +68107,19 @@
       "anomaly_streak": 0,
       "consecutive_failures": 0,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:44:53+00:00",
+      "last_checked_at": "2026-12-19T20:40:38+00:00",
       "last_error": null,
       "last_page_f_number": "F171",
       "last_status_code": 200,
-      "last_success_at": "2026-12-19T17:44:53+00:00",
+      "last_success_at": "2026-12-19T20:40:38+00:00",
       "last_valid_count": 24,
       "source_url": "https://freitag.ch/en_US/products/f171-laura"
     },
     "F201-X": {
       "anomaly_streak": 0,
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:12+00:00",
+      "last_checked_at": "2026-12-19T20:40:58+00:00",
       "last_error": "官方商品页返回 404；仅记录源不可用，不视为售罄",
       "last_page_f_number": "F201-X",
       "last_status_code": 404,
@@ -68003,19 +68131,19 @@
       "anomaly_streak": 0,
       "consecutive_failures": 0,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:07+00:00",
+      "last_checked_at": "2026-12-19T20:40:52+00:00",
       "last_error": null,
       "last_page_f_number": "F41",
       "last_status_code": 200,
-      "last_success_at": "2026-12-19T17:45:07+00:00",
+      "last_success_at": "2026-12-19T20:40:52+00:00",
       "last_valid_count": 24,
       "source_url": "https://freitag.ch/en_US/products/f41-hawaii-five-0"
     },
     "F52-X": {
       "anomaly_streak": 0,
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:10+00:00",
+      "last_checked_at": "2026-12-19T20:40:55+00:00",
       "last_error": "官方商品页返回 404；仅记录源不可用，不视为售罄",
       "last_page_f_number": "F52-X",
       "last_status_code": 404,
@@ -68025,9 +68153,9 @@
     },
     "F558": {
       "anomaly_streak": 0,
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:26+00:00",
+      "last_checked_at": "2026-12-19T20:41:12+00:00",
       "last_error": "页面没有 allVariants 商品库存列表",
       "last_page_f_number": "F558",
       "last_status_code": null,
@@ -68037,9 +68165,9 @@
     },
     "F560": {
       "anomaly_streak": 0,
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:35+00:00",
+      "last_checked_at": "2026-12-19T20:41:23+00:00",
       "last_error": "官方商品页返回 404；仅记录源不可用，不视为售罄",
       "last_page_f_number": "F560",
       "last_status_code": 404,
@@ -68049,9 +68177,9 @@
     },
     "F600": {
       "anomaly_streak": 0,
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:37+00:00",
+      "last_checked_at": "2026-12-19T20:41:25+00:00",
       "last_error": "官方商品页返回 404；仅记录源不可用，不视为售罄",
       "last_page_f_number": "F600",
       "last_status_code": 404,
@@ -68060,9 +68188,9 @@
       "source_url": "https://freitag.ch/en_US/products/f600-carter"
     },
     "F640": {
-      "consecutive_failures": 183,
+      "consecutive_failures": 184,
       "initialized": false,
-      "last_checked_at": "2026-12-19T17:45:02+00:00",
+      "last_checked_at": "2026-12-19T20:40:46+00:00",
       "last_error": "官方商品页返回 404；仅记录源不可用，不视为售罄",
       "last_status_code": 404,
       "last_valid_count": 0,
@@ -68070,9 +68198,9 @@
     },
     "F660": {
       "anomaly_streak": 0,
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:40+00:00",
+      "last_checked_at": "2026-12-19T20:41:28+00:00",
       "last_error": "页面没有 allVariants 商品库存列表",
       "last_page_f_number": "F660-07",
       "last_status_code": null,
@@ -68084,19 +68212,19 @@
       "anomaly_streak": 0,
       "consecutive_failures": 0,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:44:56+00:00",
+      "last_checked_at": "2026-12-19T20:40:41+00:00",
       "last_error": null,
       "last_page_f_number": "F705",
       "last_status_code": 200,
-      "last_success_at": "2026-12-19T17:44:56+00:00",
+      "last_success_at": "2026-12-19T20:40:41+00:00",
       "last_valid_count": 24,
       "source_url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag"
     },
     "F729": {
       "anomaly_streak": 0,
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:19+00:00",
+      "last_checked_at": "2026-12-19T20:41:05+00:00",
       "last_error": "官方商品页返回 404；仅记录源不可用，不视为售罄",
       "last_page_f_number": "F729",
       "last_status_code": 404,
@@ -68106,9 +68234,9 @@
     },
     "F733": {
       "anomaly_streak": 0,
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:49+00:00",
+      "last_checked_at": "2026-12-19T20:41:39+00:00",
       "last_error": "官方商品页返回 404；仅记录源不可用，不视为售罄",
       "last_page_f_number": "F733",
       "last_status_code": 404,
@@ -68118,9 +68246,9 @@
     },
     "RF533": {
       "anomaly_streak": 0,
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:22+00:00",
+      "last_checked_at": "2026-12-19T20:41:07+00:00",
       "last_error": "官方商品页返回 404；仅记录源不可用，不视为售罄",
       "last_page_f_number": "RF533",
       "last_status_code": 404,
@@ -68130,9 +68258,9 @@
     },
     "RF555": {
       "anomaly_streak": 0,
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:24+00:00",
+      "last_checked_at": "2026-12-19T20:41:10+00:00",
       "last_error": "官方商品页返回 404；仅记录源不可用，不视为售罄",
       "last_page_f_number": "RF555",
       "last_status_code": 404,
@@ -68144,19 +68272,19 @@
       "anomaly_streak": 0,
       "consecutive_failures": 0,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:04+00:00",
+      "last_checked_at": "2026-12-19T20:40:49+00:00",
       "last_error": null,
       "last_page_f_number": "RF640",
       "last_status_code": 200,
-      "last_success_at": "2026-12-19T17:45:04+00:00",
+      "last_success_at": "2026-12-19T20:40:49+00:00",
       "last_valid_count": 24,
       "source_url": "https://freitag.ch/en_US/products/rf640-rollin"
     },
     "RF725": {
       "anomaly_streak": 0,
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "initialized": true,
-      "last_checked_at": "2026-12-19T17:45:52+00:00",
+      "last_checked_at": "2026-12-19T20:41:42+00:00",
       "last_error": "官方商品页返回 404；仅记录源不可用，不视为售罄",
       "last_page_f_number": "RF725",
       "last_status_code": 404,
@@ -68166,7 +68294,7 @@
     }
   },
   "policy_check": {
-    "checked_at": "2026-12-19T17:44:52+00:00",
+    "checked_at": "2026-12-19T20:40:37+00:00",
     "ok": true,
     "result": "商品页允许访问；/api 禁止访问且本项目未使用该路径"
   },
@@ -69976,7 +70104,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004230010_4-20260623170551.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 4,
       "missing_checks": 0,
       "model": "F141",
@@ -70570,7 +70698,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004230105_4-20260623170602.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 3,
       "missing_checks": 0,
       "model": "F141",
@@ -71774,8 +71902,8 @@
         "https://frtg-product-images.s3.amazonaws.com/000004230265_3-20260605153541.png",
         "https://frtg-product-images.s3.amazonaws.com/000004230265_4-20260605153543.png"
       ],
-      "is_relisted": true,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 11,
       "missing_checks": 0,
       "model": "F141",
@@ -71823,7 +71951,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "sold",
+      "previous_status": "available",
       "price": 240.0,
       "primary_color": "红色",
       "secondary_colors": [],
@@ -72182,7 +72310,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:16+00:00",
       "listing_count": 2,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F141",
       "name": "BERYL",
       "official_attributes": {
@@ -72228,14 +72356,14 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 240.0,
       "primary_color": "灰色",
       "secondary_colors": [],
       "sku": "F141_000004230272",
       "source_key": "F141",
       "source_url": "https://freitag.ch/en_US/products/f141-beryl",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-14T04:49:06+00:00",
@@ -72271,6 +72399,11 @@
           "at": "2026-12-19T17:44:59+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:43+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f141-beryl?v=000004230272"
@@ -72288,7 +72421,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004230284_4-20260623170709.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 12,
       "missing_checks": 0,
       "model": "F141",
@@ -72541,7 +72674,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004230299_4-20260605153555.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 13,
       "missing_checks": 0,
       "model": "F141",
@@ -74400,7 +74533,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004235275_4-20260327083412.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 5,
       "missing_checks": 0,
       "model": "F141",
@@ -75117,7 +75250,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004306173_4-20260623171715.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 12,
       "missing_checks": 0,
       "model": "F141",
@@ -76408,7 +76541,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004307386_4-20260807133647.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 16,
       "missing_checks": 0,
       "model": "F141",
@@ -77169,7 +77302,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:16+00:00",
       "listing_count": 2,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F141",
       "name": "BERYL",
       "official_attributes": {
@@ -77215,14 +77348,14 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 240.0,
       "primary_color": "绿色",
       "secondary_colors": [],
       "sku": "F141_000004311060",
       "source_key": "F141",
       "source_url": "https://freitag.ch/en_US/products/f141-beryl",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-14T04:49:06+00:00",
@@ -77258,6 +77391,11 @@
           "at": "2026-12-19T17:44:59+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:43+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f141-beryl?v=000004311060"
@@ -78755,7 +78893,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004312288_4-20260624130052.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 11,
       "missing_checks": 0,
       "model": "F141",
@@ -79985,7 +80123,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004325527_4-20260327083856.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 4,
       "missing_checks": 0,
       "model": "F141",
@@ -80117,8 +80255,8 @@
         "https://frtg-product-images.s3.amazonaws.com/000004325555_3-20260324103811.png",
         "https://frtg-product-images.s3.amazonaws.com/000004325555_4-20260324103813.png"
       ],
-      "is_relisted": true,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 5,
       "missing_checks": 0,
       "model": "F141",
@@ -80166,7 +80304,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "sold",
+      "previous_status": "available",
       "price": 240.0,
       "primary_color": "银色",
       "secondary_colors": [],
@@ -80367,7 +80505,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004325584_4-20260327083945.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F141",
@@ -80459,8 +80597,8 @@
         "https://frtg-product-images.s3.amazonaws.com/000004325599_3-20260324103838.png",
         "https://frtg-product-images.s3.amazonaws.com/000004325599_4-20260324103839.png"
       ],
-      "is_relisted": true,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 3,
       "missing_checks": 0,
       "model": "F141",
@@ -80508,7 +80646,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "sold",
+      "previous_status": "available",
       "price": 240.0,
       "primary_color": "灰色",
       "secondary_colors": [],
@@ -80578,7 +80716,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004325671_4-20260324103948.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 4,
       "missing_checks": 0,
       "model": "F141",
@@ -80826,7 +80964,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:16+00:00",
       "listing_count": 5,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F141",
       "name": "BERYL",
       "official_attributes": {
@@ -80872,14 +81010,14 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 240.0,
       "primary_color": "绿色",
       "secondary_colors": [],
       "sku": "F141_000004325766",
       "source_key": "F141",
       "source_url": "https://freitag.ch/en_US/products/f141-beryl",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-02T09:13:25+00:00",
@@ -80980,6 +81118,11 @@
           "at": "2026-12-19T17:44:59+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:43+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f141-beryl?v=000004325766"
@@ -81526,8 +81669,8 @@
         "https://frtg-product-images.s3.amazonaws.com/000004325940_3-20260324104204.png",
         "https://frtg-product-images.s3.amazonaws.com/000004325940_4-20260324104207.png"
       ],
-      "is_relisted": true,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 8,
       "missing_checks": 0,
       "model": "F141",
@@ -81579,7 +81722,7 @@
         "score": 80,
         "worth_email": true
       },
-      "previous_status": "sold",
+      "previous_status": "available",
       "price": 240.0,
       "primary_color": "红色",
       "secondary_colors": [],
@@ -81744,7 +81887,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004325960_4-20260327084345.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F141",
@@ -83281,7 +83424,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004448081_4-20261104182802.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 13,
       "missing_checks": 0,
       "model": "F141",
@@ -84311,7 +84454,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004448332_4-20261104182002.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 8,
       "missing_checks": 0,
       "model": "F141",
@@ -87471,7 +87614,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004464753_4-20261104183029.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F141",
@@ -88137,7 +88280,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004464771_4-20261104183100.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F141",
@@ -88495,7 +88638,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004464873_4-20260807131010.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F141",
@@ -88716,7 +88859,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004485400_4-20261104182151.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 3,
       "missing_checks": 0,
       "model": "F141",
@@ -89232,7 +89375,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:16+00:00",
       "listing_count": 9,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F141",
       "name": "BERYL",
       "official_attributes": {
@@ -89278,14 +89421,14 @@
         "score": 26,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 240.0,
       "primary_color": "灰色",
       "secondary_colors": [],
       "sku": "F141_000004501673",
       "source_key": "F141",
       "source_url": "https://freitag.ch/en_US/products/f141-beryl",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-11-18T16:48:22+00:00",
@@ -89456,6 +89599,11 @@
           "at": "2026-12-19T17:44:59+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:43+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f141-beryl?v=000004501673"
@@ -90167,7 +90315,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004501794_4-20261104182210.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F141",
@@ -90362,7 +90510,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004501890_4-20261104182215.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:59+00:00",
+      "last_seen_at": "2026-12-19T20:40:43+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F141",
@@ -96883,8 +97031,8 @@
         "https://frtg-product-images.s3.amazonaws.com/000004383537_3-20261201001307.png",
         "https://frtg-product-images.s3.amazonaws.com/000004383537_4-20261201001310.png"
       ],
-      "is_relisted": true,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F171",
@@ -96933,7 +97081,7 @@
         "score": 62,
         "worth_email": false
       },
-      "previous_status": "sold",
+      "previous_status": "available",
       "price": 250.0,
       "primary_color": "灰色",
       "secondary_colors": [],
@@ -97351,7 +97499,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:11+00:00",
       "listing_count": 1,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -97398,14 +97546,14 @@
         "score": 58,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 250.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
       "sku": "F171_000004383571",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-18T22:56:19+00:00",
@@ -97416,6 +97564,11 @@
           "at": "2026-12-19T17:44:53+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004383571"
@@ -97611,7 +97764,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T17:44:53+00:00",
       "listing_count": 3,
-      "missing_checks": 0,
+      "missing_checks": 1,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -97664,7 +97817,7 @@
       "sku": "F171_000004383582",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "available",
+      "status": "possibly_sold",
       "status_history": [
         {
           "at": "2026-12-14T21:49:20+00:00",
@@ -97700,6 +97853,11 @@
           "at": "2026-12-19T07:10:11+00:00",
           "reason": "relisted",
           "status": "available"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "first_missing_check",
+          "status": "possibly_sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004383582"
@@ -98796,7 +98954,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:11+00:00",
       "listing_count": 2,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -98842,14 +99000,14 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 250.0,
       "primary_color": "橙色",
       "secondary_colors": [],
       "sku": "F171_000004383865",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-14T21:49:20+00:00",
@@ -98885,6 +99043,11 @@
           "at": "2026-12-19T17:44:53+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004383865"
@@ -99103,7 +99266,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004383876_4-20261215163426.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F171",
@@ -99183,8 +99346,8 @@
         "https://frtg-product-images.s3.amazonaws.com/000004383884_3-20261215164346.png",
         "https://frtg-product-images.s3.amazonaws.com/000004383884_4-20261215164409.png"
       ],
-      "is_relisted": true,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F171",
@@ -99232,7 +99395,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "sold",
+      "previous_status": "available",
       "price": 250.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
@@ -99471,7 +99634,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004383894_4-20261215154544.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F171",
@@ -100126,7 +100289,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004383928_4-20261215154641.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F171",
@@ -100174,7 +100337,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": null,
+      "previous_status": "available",
       "price": 250.0,
       "primary_color": "白色",
       "secondary_colors": [],
@@ -100949,7 +101112,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004383997_4-20261215163444.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F171",
@@ -100997,7 +101160,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": null,
+      "previous_status": "available",
       "price": 250.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
@@ -101203,7 +101366,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004385026_4-20261215154727.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F171",
@@ -101251,7 +101414,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": null,
+      "previous_status": "available",
       "price": 250.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
@@ -101532,6 +101695,84 @@
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004385045"
     },
+    "F171_000004385079": {
+      "currency": "USD",
+      "family": "F171",
+      "first_seen_at": "2026-12-19T20:40:38+00:00",
+      "full_name": "F171 LAURA",
+      "id": "F171_000004385079",
+      "images": [
+        "https://frtg-product-images.s3.amazonaws.com/000004385079_1-20261201145321.png",
+        "https://frtg-product-images.s3.amazonaws.com/000004385079_2-20261201145322.png",
+        "https://frtg-product-images.s3.amazonaws.com/000004385079_3-20261201145324.png",
+        "https://frtg-product-images.s3.amazonaws.com/000004385079_4-20261201145326.png"
+      ],
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
+      "listing_count": 1,
+      "missing_checks": 0,
+      "model": "F171",
+      "name": "LAURA",
+      "official_attributes": {
+        "description": null,
+        "design": "未标注",
+        "finish": "未标注",
+        "good_type": null
+      },
+      "official_item_number": "000004385079",
+      "pattern": {
+        "categories": [
+          "B 特殊几何图案"
+        ],
+        "confidence": 0.45,
+        "level": "普通",
+        "method": "用户参考稀有皮特征 v1（文字、具象/摄影、黑白图像、虹彩）+ 本地可解释规则，未使用付费视觉 API",
+        "metrics": {
+          "coarse_edge_density": 0.0121,
+          "coarse_entropy": 6.664,
+          "column_jump_ratio": 0.2857,
+          "dominant_color_ratio": 0.1685,
+          "edge_density": 0.0736,
+          "entropy": 6.053,
+          "meaningful_colors": 11.0,
+          "meaningful_hues": 2.0,
+          "nearest_history_hash_distance": 55.0,
+          "row_jump_ratio": 0.1429,
+          "saturation": 0.2113
+        },
+        "ocr_available": true,
+        "ocr_text": "VVC",
+        "perceptual_hash": "ffffdcb4d7be57b077b077307330733e231e000003c080018000800080008000",
+        "reason": "检测到较明显的条纹/几何边界候选；多个大面积色块并存，且没有单一颜色占绝对主导",
+        "reference_match": {
+          "categories": [],
+          "email_eligible": false,
+          "matched": false,
+          "reason": "未命中用户参考稀有皮的主题特征",
+          "score": 0,
+          "source_count": 16,
+          "version": "2026-10-28-user-reference-v2"
+        },
+        "score": 26,
+        "worth_email": false
+      },
+      "previous_status": null,
+      "price": 250.0,
+      "primary_color": "黑色",
+      "secondary_colors": [],
+      "sku": "F171_000004385079",
+      "source_key": "F171",
+      "source_url": "https://freitag.ch/en_US/products/f171-laura",
+      "status": "available",
+      "status_history": [
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "new",
+          "status": "available"
+        }
+      ],
+      "url": "https://freitag.ch/en_US/products/f171-laura?v=000004385079"
+    },
     "F171_000004385086": {
       "currency": "USD",
       "family": "F171",
@@ -101651,8 +101892,8 @@
         "https://frtg-product-images.s3.amazonaws.com/000004385109_3-20261215154744.png",
         "https://frtg-product-images.s3.amazonaws.com/000004385109_4-20261215154746.png"
       ],
-      "is_relisted": true,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F171",
@@ -101700,7 +101941,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "sold",
+      "previous_status": "available",
       "price": 250.0,
       "primary_color": "sand",
       "secondary_colors": [],
@@ -101978,7 +102219,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:11+00:00",
       "listing_count": 6,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -102024,14 +102265,14 @@
         "score": 26,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 250.0,
       "primary_color": "黄色",
       "secondary_colors": [],
       "sku": "F171_000004385128",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-01T11:19:42+00:00",
@@ -102137,6 +102378,11 @@
           "at": "2026-12-19T17:44:53+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004385128"
@@ -102153,8 +102399,8 @@
         "https://frtg-product-images.s3.amazonaws.com/000004385134_3-20261201001452.png",
         "https://frtg-product-images.s3.amazonaws.com/000004385134_4-20261201001454.png"
       ],
-      "is_relisted": true,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 5,
       "missing_checks": 0,
       "model": "F171",
@@ -102202,7 +102448,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "sold",
+      "previous_status": "available",
       "price": 250.0,
       "primary_color": "黄色",
       "secondary_colors": [],
@@ -103272,7 +103518,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004385291_4-20261201001552.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F171",
@@ -103320,7 +103566,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": null,
+      "previous_status": "available",
       "price": 250.0,
       "primary_color": "红色",
       "secondary_colors": [],
@@ -103438,7 +103684,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004385301_4-20261215154921.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F171",
@@ -103486,7 +103732,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": null,
+      "previous_status": "available",
       "price": 250.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
@@ -103516,9 +103762,9 @@
         "https://frtg-product-images.s3.amazonaws.com/000004385318_4-20261215163623.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T13:26:11+00:00",
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 1,
-      "missing_checks": 1,
+      "missing_checks": 0,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -103564,14 +103810,14 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 250.0,
       "primary_color": "橙色",
       "secondary_colors": [],
       "sku": "F171_000004385318",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "possibly_sold",
+      "status": "available",
       "status_history": [
         {
           "at": "2026-12-18T22:56:19+00:00",
@@ -103582,6 +103828,11 @@
           "at": "2026-12-19T17:44:53+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "returned_before_confirmation",
+          "status": "available"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004385318"
@@ -103601,7 +103852,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T17:44:53+00:00",
       "listing_count": 3,
-      "missing_checks": 0,
+      "missing_checks": 1,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -103654,7 +103905,7 @@
       "sku": "F171_000004385337",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "available",
+      "status": "possibly_sold",
       "status_history": [
         {
           "at": "2026-12-16T07:33:38+00:00",
@@ -103690,6 +103941,11 @@
           "at": "2026-12-19T07:10:11+00:00",
           "reason": "relisted",
           "status": "available"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "first_missing_check",
+          "status": "possibly_sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004385337"
@@ -103709,7 +103965,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:11+00:00",
       "listing_count": 1,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -103759,14 +104015,14 @@
         "score": 72,
         "worth_email": true
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 250.0,
       "primary_color": "银色",
       "secondary_colors": [],
       "sku": "F171_000004385349",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-18T22:56:19+00:00",
@@ -103777,6 +104033,11 @@
           "at": "2026-12-19T17:44:53+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004385349"
@@ -103793,8 +104054,8 @@
         "https://frtg-product-images.s3.amazonaws.com/000004385370_3-20261215154947.png",
         "https://frtg-product-images.s3.amazonaws.com/000004385370_4-20261215154949.png"
       ],
-      "is_relisted": true,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F171",
@@ -103846,7 +104107,7 @@
         "score": 72,
         "worth_email": true
       },
-      "previous_status": "sold",
+      "previous_status": "available",
       "price": 250.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
@@ -104340,8 +104601,8 @@
         "https://frtg-product-images.s3.amazonaws.com/000004385416_3-20261215163638.png",
         "https://frtg-product-images.s3.amazonaws.com/000004385416_4-20261215163641.png"
       ],
-      "is_relisted": true,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F171",
@@ -104389,7 +104650,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "sold",
+      "previous_status": "available",
       "price": 250.0,
       "primary_color": "红色",
       "secondary_colors": [],
@@ -104807,7 +105068,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:11+00:00",
       "listing_count": 1,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -104853,14 +105114,14 @@
         "score": 26,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 250.0,
       "primary_color": "creme",
       "secondary_colors": [],
       "sku": "F171_000004385480",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-18T22:56:19+00:00",
@@ -104871,6 +105132,11 @@
           "at": "2026-12-19T17:44:53+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004385480"
@@ -104976,7 +105242,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004385485_4-20261215155034.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F171",
@@ -105024,7 +105290,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": null,
+      "previous_status": "available",
       "price": 250.0,
       "primary_color": "白色",
       "secondary_colors": [],
@@ -106156,17 +106422,17 @@
         "https://frtg-product-images.s3.amazonaws.com/000004393596_3-20261005165826.png",
         "https://frtg-product-images.s3.amazonaws.com/000004393596_4-20261005165828.png"
       ],
-      "is_relisted": false,
-      "last_seen_at": "2026-11-27T21:44:13+00:00",
-      "listing_count": 1,
-      "missing_checks": 2,
+      "is_relisted": true,
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
+      "listing_count": 2,
+      "missing_checks": 0,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
-        "description": "SHOULDER BAG SMALL",
-        "design": "Bild/Foto",
-        "finish": "glänzend",
-        "good_type": "UNIKAT"
+        "description": null,
+        "design": "未标注",
+        "finish": "未标注",
+        "good_type": null
       },
       "official_item_number": "000004393596",
       "pattern": {
@@ -106188,7 +106454,7 @@
           "entropy": 7.042,
           "meaningful_colors": 11.0,
           "meaningful_hues": 2.0,
-          "nearest_history_hash_distance": 40.0,
+          "nearest_history_hash_distance": 0.0,
           "row_jump_ratio": 0.3016,
           "saturation": 0.2846
         },
@@ -106211,16 +106477,14 @@
         "score": 88,
         "worth_email": true
       },
-      "previous_status": "possibly_sold",
+      "previous_status": "sold",
       "price": 250.0,
       "primary_color": "蓝色",
-      "secondary_colors": [
-        "灰色"
-      ],
+      "secondary_colors": [],
       "sku": "F171_000004393596",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "sold",
+      "status": "available",
       "status_history": [
         {
           "at": "2026-11-27T21:44:13+00:00",
@@ -106236,9 +106500,14 @@
           "at": "2026-11-28T12:33:06+00:00",
           "reason": "two_valid_checks",
           "status": "sold"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "relisted",
+          "status": "available"
         }
       ],
-      "url": "https://freitag.ch/products/f171-laura?v=000004393596"
+      "url": "https://freitag.ch/en_US/products/f171-laura?v=000004393596"
     },
     "F171_000004393658": {
       "currency": "USD",
@@ -108495,7 +108764,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:11+00:00",
       "listing_count": 2,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -108541,14 +108810,14 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 250.0,
       "primary_color": "白色",
       "secondary_colors": [],
       "sku": "F171_000004394126",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-16T18:30:30+00:00",
@@ -108574,6 +108843,11 @@
           "at": "2026-12-19T17:44:53+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004394126"
@@ -108591,7 +108865,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004394131_4-20261215163747.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F171",
@@ -109041,6 +109315,84 @@
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004394177"
+    },
+    "F171_000004394256": {
+      "currency": "USD",
+      "family": "F171",
+      "first_seen_at": "2026-12-19T20:40:38+00:00",
+      "full_name": "F171 LAURA",
+      "id": "F171_000004394256",
+      "images": [
+        "https://frtg-product-images.s3.amazonaws.com/000004394256_1-20261215155056.png",
+        "https://frtg-product-images.s3.amazonaws.com/000004394256_2-20261215155059.png",
+        "https://frtg-product-images.s3.amazonaws.com/000004394256_3-20261215155102.png",
+        "https://frtg-product-images.s3.amazonaws.com/000004394256_4-20261215155110.png"
+      ],
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
+      "listing_count": 1,
+      "missing_checks": 0,
+      "model": "F171",
+      "name": "LAURA",
+      "official_attributes": {
+        "description": null,
+        "design": "未标注",
+        "finish": "未标注",
+        "good_type": null
+      },
+      "official_item_number": "000004394256",
+      "pattern": {
+        "categories": [
+          "B 特殊几何图案"
+        ],
+        "confidence": 0.45,
+        "level": "普通",
+        "method": "用户参考稀有皮特征 v1（文字、具象/摄影、黑白图像、虹彩）+ 本地可解释规则，未使用付费视觉 API",
+        "metrics": {
+          "coarse_edge_density": 0.0085,
+          "coarse_entropy": 5.417,
+          "column_jump_ratio": 0.0476,
+          "dominant_color_ratio": 0.1371,
+          "edge_density": 0.0514,
+          "entropy": 5.09,
+          "meaningful_colors": 12.0,
+          "meaningful_hues": 0.0,
+          "nearest_history_hash_distance": 8.0,
+          "row_jump_ratio": 0.0952,
+          "saturation": 0.056
+        },
+        "ocr_available": true,
+        "ocr_text": "",
+        "perceptual_hash": "7ffe7ffe7fffffffffffffffffffffff7fff7fff783f783f783ff83f80018001",
+        "reason": "多个大面积色块并存，且没有单一颜色占绝对主导",
+        "reference_match": {
+          "categories": [],
+          "email_eligible": false,
+          "matched": false,
+          "reason": "未命中用户参考稀有皮的主题特征",
+          "score": 0,
+          "source_count": 16,
+          "version": "2026-10-28-user-reference-v2"
+        },
+        "score": 12,
+        "worth_email": false
+      },
+      "previous_status": null,
+      "price": 250.0,
+      "primary_color": "白色",
+      "secondary_colors": [],
+      "sku": "F171_000004394256",
+      "source_key": "F171",
+      "source_url": "https://freitag.ch/en_US/products/f171-laura",
+      "status": "available",
+      "status_history": [
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "new",
+          "status": "available"
+        }
+      ],
+      "url": "https://freitag.ch/en_US/products/f171-laura?v=000004394256"
     },
     "F171_000004394270": {
       "currency": "USD",
@@ -121142,7 +121494,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004409045_4-20261005170135.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 9,
       "missing_checks": 0,
       "model": "F171",
@@ -121415,7 +121767,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004409105_4-20261002144535.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 8,
       "missing_checks": 0,
       "model": "F171",
@@ -124760,7 +125112,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:11+00:00",
       "listing_count": 2,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -124806,14 +125158,14 @@
         "score": 26,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 250.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
       "sku": "F171_000004431506",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-14T21:49:20+00:00",
@@ -124849,6 +125201,11 @@
           "at": "2026-12-19T17:44:53+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004431506"
@@ -125765,7 +126122,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004431661_4-20261201001720.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 3,
       "missing_checks": 0,
       "model": "F171",
@@ -126057,7 +126414,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:11+00:00",
       "listing_count": 3,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -126103,14 +126460,14 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 250.0,
       "primary_color": "digitaldruck",
       "secondary_colors": [],
       "sku": "F171_000004431698",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-15T15:51:17+00:00",
@@ -126151,6 +126508,11 @@
           "at": "2026-12-19T17:44:53+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004431698"
@@ -126674,7 +127036,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T17:44:53+00:00",
       "listing_count": 4,
-      "missing_checks": 0,
+      "missing_checks": 1,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -126727,7 +127089,7 @@
       "sku": "F171_000004431734",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "available",
+      "status": "possibly_sold",
       "status_history": [
         {
           "at": "2026-12-11T01:45:29+00:00",
@@ -126788,6 +127150,11 @@
           "at": "2026-12-19T07:10:11+00:00",
           "reason": "relisted",
           "status": "available"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "first_missing_check",
+          "status": "possibly_sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004431734"
@@ -127071,7 +127438,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004431738_4-20261201145949.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:53+00:00",
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
       "listing_count": 6,
       "missing_checks": 0,
       "model": "F171",
@@ -127427,7 +127794,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T17:44:53+00:00",
       "listing_count": 4,
-      "missing_checks": 0,
+      "missing_checks": 1,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -127480,7 +127847,7 @@
       "sku": "F171_000004431785",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "available",
+      "status": "possibly_sold",
       "status_history": [
         {
           "at": "2026-12-06T11:05:52+00:00",
@@ -127541,6 +127908,11 @@
           "at": "2026-12-19T01:47:54+00:00",
           "reason": "relisted",
           "status": "available"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "first_missing_check",
+          "status": "possibly_sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004431785"
@@ -130882,6 +131254,84 @@
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004433244"
     },
+    "F171_000004433246": {
+      "currency": "USD",
+      "family": "F171",
+      "first_seen_at": "2026-12-19T20:40:38+00:00",
+      "full_name": "F171 LAURA",
+      "id": "F171_000004433246",
+      "images": [
+        "https://frtg-product-images.s3.amazonaws.com/000004433246_1-20261201002832.png",
+        "https://frtg-product-images.s3.amazonaws.com/000004433246_2-20261201002834.png",
+        "https://frtg-product-images.s3.amazonaws.com/000004433246_3-20261201002835.png",
+        "https://frtg-product-images.s3.amazonaws.com/000004433246_4-20261201002837.png"
+      ],
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:38+00:00",
+      "listing_count": 1,
+      "missing_checks": 0,
+      "model": "F171",
+      "name": "LAURA",
+      "official_attributes": {
+        "description": null,
+        "design": "未标注",
+        "finish": "未标注",
+        "good_type": null
+      },
+      "official_item_number": "000004433246",
+      "pattern": {
+        "categories": [
+          "B 特殊几何图案"
+        ],
+        "confidence": 0.45,
+        "level": "普通",
+        "method": "用户参考稀有皮特征 v1（文字、具象/摄影、黑白图像、虹彩）+ 本地可解释规则，未使用付费视觉 API",
+        "metrics": {
+          "coarse_edge_density": 0.013,
+          "coarse_entropy": 6.201,
+          "column_jump_ratio": 0.0476,
+          "dominant_color_ratio": 0.1395,
+          "edge_density": 0.0607,
+          "entropy": 5.736,
+          "meaningful_colors": 12.0,
+          "meaningful_hues": 7.0,
+          "nearest_history_hash_distance": 26.0,
+          "row_jump_ratio": 0.0952,
+          "saturation": 0.4059
+        },
+        "ocr_available": true,
+        "ocr_text": "I",
+        "perceptual_hash": "fffefffefffeffffffffffffffffe0ff803f001e000f00070007000300018001",
+        "reason": "多个大面积色块并存，且没有单一颜色占绝对主导",
+        "reference_match": {
+          "categories": [],
+          "email_eligible": false,
+          "matched": false,
+          "reason": "未命中用户参考稀有皮的主题特征",
+          "score": 0,
+          "source_count": 16,
+          "version": "2026-10-28-user-reference-v2"
+        },
+        "score": 12,
+        "worth_email": false
+      },
+      "previous_status": null,
+      "price": 250.0,
+      "primary_color": "红色",
+      "secondary_colors": [],
+      "sku": "F171_000004433246",
+      "source_key": "F171",
+      "source_url": "https://freitag.ch/en_US/products/f171-laura",
+      "status": "available",
+      "status_history": [
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "new",
+          "status": "available"
+        }
+      ],
+      "url": "https://freitag.ch/en_US/products/f171-laura?v=000004433246"
+    },
     "F171_000004433273": {
       "currency": "USD",
       "family": "F171",
@@ -132123,7 +132573,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T17:44:53+00:00",
       "listing_count": 4,
-      "missing_checks": 0,
+      "missing_checks": 1,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -132176,7 +132626,7 @@
       "sku": "F171_000004438588",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "available",
+      "status": "possibly_sold",
       "status_history": [
         {
           "at": "2026-12-13T00:43:43+00:00",
@@ -132227,6 +132677,11 @@
           "at": "2026-12-19T07:10:11+00:00",
           "reason": "relisted",
           "status": "available"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "first_missing_check",
+          "status": "possibly_sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004438588"
@@ -132467,7 +132922,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:11+00:00",
       "listing_count": 1,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -132513,14 +132968,14 @@
         "score": 26,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 250.0,
       "primary_color": "白色",
       "secondary_colors": [],
       "sku": "F171_000004438635",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-18T22:56:19+00:00",
@@ -132531,6 +132986,11 @@
           "at": "2026-12-19T17:44:53+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004438635"
@@ -132751,7 +133211,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:11+00:00",
       "listing_count": 3,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -132797,14 +133257,14 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 250.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
       "sku": "F171_000004438663",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-15T15:51:17+00:00",
@@ -132845,6 +133305,11 @@
           "at": "2026-12-19T17:44:53+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004438663"
@@ -133055,7 +133520,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:11+00:00",
       "listing_count": 2,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F171",
       "name": "LAURA",
       "official_attributes": {
@@ -133101,14 +133566,14 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 250.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
       "sku": "F171_000004438669",
       "source_key": "F171",
       "source_url": "https://freitag.ch/en_US/products/f171-laura",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-15T15:51:17+00:00",
@@ -133144,6 +133609,11 @@
           "at": "2026-12-19T17:44:53+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:38+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f171-laura?v=000004438669"
@@ -138385,7 +138855,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004055874_4-20261104133604.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 14,
       "missing_checks": 0,
       "model": "F41",
@@ -139382,7 +139852,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004143519_4-20261216160628.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F41",
@@ -140441,7 +140911,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004231935_4-20260515152956.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 10,
       "missing_checks": 0,
       "model": "F41",
@@ -148855,7 +149325,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004283238_4-20260629125515.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F41",
@@ -149039,7 +149509,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004283342_4-20260624125557.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 9,
       "missing_checks": 0,
       "model": "F41",
@@ -152704,7 +153174,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004342206_4-20261216160731.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F41",
@@ -153239,7 +153709,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004342309_4-20261216155245.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F41",
@@ -154097,7 +154567,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004342409_4-20261216155309.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F41",
@@ -156959,7 +157429,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004344457_4-20261201170939.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 4,
       "missing_checks": 0,
       "model": "F41",
@@ -158464,7 +158934,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004344805_4-20261216155430.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F41",
@@ -159074,7 +159544,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004344847_4-20261201171053.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F41",
@@ -161139,7 +161609,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004350018_4-20261214134239.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F41",
@@ -161804,7 +162274,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004350352_4-20261211180820.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 3,
       "missing_checks": 0,
       "model": "F41",
@@ -174010,9 +174480,9 @@
         "https://frtg-product-images.s3.amazonaws.com/000004361293_4-20261123001157.png"
       ],
       "is_relisted": true,
-      "last_seen_at": "2026-12-17T18:45:21+00:00",
-      "listing_count": 7,
-      "missing_checks": 2,
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
+      "listing_count": 8,
+      "missing_checks": 0,
       "model": "F41",
       "name": "HAWAII FIVE-0",
       "official_attributes": {
@@ -174062,14 +174532,14 @@
         "score": 81,
         "worth_email": true
       },
-      "previous_status": "possibly_sold",
+      "previous_status": "sold",
       "price": 240.0,
       "primary_color": "白色",
       "secondary_colors": [],
       "sku": "F41_000004361293",
       "source_key": "F41",
       "source_url": "https://freitag.ch/en_US/products/f41-hawaii-five-0",
-      "status": "sold",
+      "status": "available",
       "status_history": [
         {
           "at": "2026-11-30T22:46:33+00:00",
@@ -174175,6 +174645,11 @@
           "at": "2026-12-18T01:51:59+00:00",
           "reason": "two_valid_checks",
           "status": "sold"
+        },
+        {
+          "at": "2026-12-19T20:40:52+00:00",
+          "reason": "relisted",
+          "status": "available"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f41-hawaii-five-0?v=000004361293"
@@ -175679,7 +176154,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004361371_4-20261202124116.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 4,
       "missing_checks": 0,
       "model": "F41",
@@ -176894,7 +177369,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T17:45:07+00:00",
       "listing_count": 3,
-      "missing_checks": 0,
+      "missing_checks": 1,
       "model": "F41",
       "name": "HAWAII FIVE-0",
       "official_attributes": {
@@ -176947,7 +177422,7 @@
       "sku": "F41_000004361472",
       "source_key": "F41",
       "source_url": "https://freitag.ch/en_US/products/f41-hawaii-five-0",
-      "status": "available",
+      "status": "possibly_sold",
       "status_history": [
         {
           "at": "2026-12-15T15:51:30+00:00",
@@ -176983,6 +177458,11 @@
           "at": "2026-12-19T13:26:23+00:00",
           "reason": "relisted",
           "status": "available"
+        },
+        {
+          "at": "2026-12-19T20:40:52+00:00",
+          "reason": "first_missing_check",
+          "status": "possibly_sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f41-hawaii-five-0?v=000004361472"
@@ -179949,7 +180429,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004386859_4-20261202113954.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F41",
@@ -182596,9 +183076,9 @@
         "https://frtg-product-images.s3.amazonaws.com/000004386947_4-20261123014057.png"
       ],
       "is_relisted": true,
-      "last_seen_at": "2026-12-17T18:45:21+00:00",
-      "listing_count": 2,
-      "missing_checks": 2,
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
+      "listing_count": 3,
+      "missing_checks": 0,
       "model": "F41",
       "name": "HAWAII FIVE-0",
       "official_attributes": {
@@ -182644,14 +183124,14 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "possibly_sold",
+      "previous_status": "sold",
       "price": 240.0,
       "primary_color": "绿色",
       "secondary_colors": [],
       "sku": "F41_000004386947",
       "source_key": "F41",
       "source_url": "https://freitag.ch/en_US/products/f41-hawaii-five-0",
-      "status": "sold",
+      "status": "available",
       "status_history": [
         {
           "at": "2026-12-14T04:49:13+00:00",
@@ -182682,6 +183162,11 @@
           "at": "2026-12-18T01:51:59+00:00",
           "reason": "two_valid_checks",
           "status": "sold"
+        },
+        {
+          "at": "2026-12-19T20:40:52+00:00",
+          "reason": "relisted",
+          "status": "available"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f41-hawaii-five-0?v=000004386947"
@@ -184975,7 +185460,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T17:45:07+00:00",
       "listing_count": 7,
-      "missing_checks": 0,
+      "missing_checks": 1,
       "model": "F41",
       "name": "HAWAII FIVE-0",
       "official_attributes": {
@@ -185028,7 +185513,7 @@
       "sku": "F41_000004395223",
       "source_key": "F41",
       "source_url": "https://freitag.ch/en_US/products/f41-hawaii-five-0",
-      "status": "available",
+      "status": "possibly_sold",
       "status_history": [
         {
           "at": "2026-12-04T07:27:58+00:00",
@@ -185124,6 +185609,11 @@
           "at": "2026-12-19T07:10:25+00:00",
           "reason": "relisted",
           "status": "available"
+        },
+        {
+          "at": "2026-12-19T20:40:52+00:00",
+          "reason": "first_missing_check",
+          "status": "possibly_sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f41-hawaii-five-0?v=000004395223"
@@ -194940,10 +195430,10 @@
         "https://frtg-product-images.s3.amazonaws.com/000004398543_3-20261014083639.png",
         "https://frtg-product-images.s3.amazonaws.com/000004398543_4-20261014083640.png"
       ],
-      "is_relisted": false,
-      "last_seen_at": "2026-12-17T18:45:21+00:00",
-      "listing_count": 1,
-      "missing_checks": 2,
+      "is_relisted": true,
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
+      "listing_count": 2,
+      "missing_checks": 0,
       "model": "F41",
       "name": "HAWAII FIVE-0",
       "official_attributes": {
@@ -194969,7 +195459,7 @@
           "entropy": 5.887,
           "meaningful_colors": 10.0,
           "meaningful_hues": 1.0,
-          "nearest_history_hash_distance": 44.0,
+          "nearest_history_hash_distance": 0.0,
           "row_jump_ratio": 0.0317,
           "saturation": 0.7581
         },
@@ -194989,14 +195479,14 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "possibly_sold",
+      "previous_status": "sold",
       "price": 240.0,
       "primary_color": "红色",
       "secondary_colors": [],
       "sku": "F41_000004398543",
       "source_key": "F41",
       "source_url": "https://freitag.ch/en_US/products/f41-hawaii-five-0",
-      "status": "sold",
+      "status": "available",
       "status_history": [
         {
           "at": "2026-12-17T18:45:21+00:00",
@@ -195012,6 +195502,11 @@
           "at": "2026-12-18T01:51:59+00:00",
           "reason": "two_valid_checks",
           "status": "sold"
+        },
+        {
+          "at": "2026-12-19T20:40:52+00:00",
+          "reason": "relisted",
+          "status": "available"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f41-hawaii-five-0?v=000004398543"
@@ -208511,10 +209006,10 @@
         "https://frtg-product-images.s3.amazonaws.com/000004408543_3-20261216161158.png",
         "https://frtg-product-images.s3.amazonaws.com/000004408543_4-20261216161200.png"
       ],
-      "is_relisted": false,
-      "last_seen_at": "2026-12-17T18:45:21+00:00",
-      "listing_count": 1,
-      "missing_checks": 2,
+      "is_relisted": true,
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
+      "listing_count": 2,
+      "missing_checks": 0,
       "model": "F41",
       "name": "HAWAII FIVE-0",
       "official_attributes": {
@@ -208540,7 +209035,7 @@
           "entropy": 6.269,
           "meaningful_colors": 12.0,
           "meaningful_hues": 0.0,
-          "nearest_history_hash_distance": 7.0,
+          "nearest_history_hash_distance": 0.0,
           "row_jump_ratio": 0.1111,
           "saturation": 0.0669
         },
@@ -208560,14 +209055,14 @@
         "score": 26,
         "worth_email": false
       },
-      "previous_status": "possibly_sold",
+      "previous_status": "sold",
       "price": 240.0,
       "primary_color": "灰色",
       "secondary_colors": [],
       "sku": "F41_000004408543",
       "source_key": "F41",
       "source_url": "https://freitag.ch/en_US/products/f41-hawaii-five-0",
-      "status": "sold",
+      "status": "available",
       "status_history": [
         {
           "at": "2026-12-17T18:45:21+00:00",
@@ -208583,6 +209078,11 @@
           "at": "2026-12-18T01:51:59+00:00",
           "reason": "two_valid_checks",
           "status": "sold"
+        },
+        {
+          "at": "2026-12-19T20:40:52+00:00",
+          "reason": "relisted",
+          "status": "available"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f41-hawaii-five-0?v=000004408543"
@@ -208600,7 +209100,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004408554_4-20261214145559.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F41",
@@ -210704,7 +211204,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T17:45:07+00:00",
       "listing_count": 1,
-      "missing_checks": 0,
+      "missing_checks": 1,
       "model": "F41",
       "name": "HAWAII FIVE-0",
       "official_attributes": {
@@ -210757,12 +211257,17 @@
       "sku": "F41_000004408788",
       "source_key": "F41",
       "source_url": "https://freitag.ch/en_US/products/f41-hawaii-five-0",
-      "status": "available",
+      "status": "possibly_sold",
       "status_history": [
         {
           "at": "2026-12-18T22:56:34+00:00",
           "reason": "new",
           "status": "available"
+        },
+        {
+          "at": "2026-12-19T20:40:52+00:00",
+          "reason": "first_missing_check",
+          "status": "possibly_sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f41-hawaii-five-0?v=000004408788"
@@ -210986,7 +211491,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004408800_4-20261216161224.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F41",
@@ -213795,7 +214300,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T17:45:07+00:00",
       "listing_count": 3,
-      "missing_checks": 0,
+      "missing_checks": 1,
       "model": "F41",
       "name": "HAWAII FIVE-0",
       "official_attributes": {
@@ -213852,7 +214357,7 @@
       "sku": "F41_000004487675",
       "source_key": "F41",
       "source_url": "https://freitag.ch/en_US/products/f41-hawaii-five-0",
-      "status": "available",
+      "status": "possibly_sold",
       "status_history": [
         {
           "at": "2026-12-15T15:51:30+00:00",
@@ -213888,6 +214393,11 @@
           "at": "2026-12-19T07:10:25+00:00",
           "reason": "relisted",
           "status": "available"
+        },
+        {
+          "at": "2026-12-19T20:40:52+00:00",
+          "reason": "first_missing_check",
+          "status": "possibly_sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f41-hawaii-five-0?v=000004487675"
@@ -214512,7 +215022,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004487731_4-20261123005048.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 5,
       "missing_checks": 0,
       "model": "F41",
@@ -216562,7 +217072,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004493091_4-20261216115635.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F41",
@@ -216853,7 +217363,7 @@
         "https://frtg-product-images.s3.amazonaws.com/000004493243_4-20260629153935.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:07+00:00",
+      "last_seen_at": "2026-12-19T20:40:52+00:00",
       "listing_count": 5,
       "missing_checks": 0,
       "model": "F41",
@@ -222778,7 +223288,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000570203_2-20250128145351.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 5,
       "missing_checks": 0,
       "model": "F705",
@@ -222914,7 +223424,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000574263_2-20250318172720.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 4,
       "missing_checks": 0,
       "model": "F705",
@@ -224994,7 +225504,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000611548_2-20251208153925.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F705",
@@ -225302,7 +225812,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000611568_2-20251208154027.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 9,
       "missing_checks": 0,
       "model": "F705",
@@ -225498,7 +226008,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000618819_2-20260206150513.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F705",
@@ -226392,7 +226902,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000652360_2-20261215081349.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F705",
@@ -226560,7 +227070,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:14+00:00",
       "listing_count": 1,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F705",
       "name": "SECRID X FREITAG",
       "official_attributes": {
@@ -226607,14 +227117,14 @@
         "score": 67,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 120.0,
       "primary_color": "橙色",
       "secondary_colors": [],
       "sku": "F705_010000652370",
       "source_key": "F705",
       "source_url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-18T01:51:47+00:00",
@@ -226625,6 +227135,11 @@
           "at": "2026-12-19T17:44:56+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:41+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag?v=010000652370"
@@ -226640,7 +227155,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000652374_2-20261215081513.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F705",
@@ -226716,7 +227231,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000652377_2-20261215081522.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F705",
@@ -226765,7 +227280,7 @@
         "score": 67,
         "worth_email": false
       },
-      "previous_status": null,
+      "previous_status": "available",
       "price": 120.0,
       "primary_color": "橙色",
       "secondary_colors": [],
@@ -226793,7 +227308,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000652384_2-20261215081551.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F705",
@@ -226869,7 +227384,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000652385_2-20261215081600.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F705",
@@ -226917,7 +227432,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": null,
+      "previous_status": "available",
       "price": 120.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
@@ -227299,7 +227814,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:14+00:00",
       "listing_count": 1,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F705",
       "name": "SECRID X FREITAG",
       "official_attributes": {
@@ -227349,14 +227864,14 @@
         "score": 72,
         "worth_email": true
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 120.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
       "sku": "F705_010000652416",
       "source_key": "F705",
       "source_url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-18T01:51:47+00:00",
@@ -227367,6 +227882,11 @@
           "at": "2026-12-19T17:44:56+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:41+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag?v=010000652416"
@@ -227382,7 +227902,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000652423_2-20261214163204.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F705",
@@ -227430,7 +227950,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": null,
+      "previous_status": "available",
       "price": 120.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
@@ -227460,7 +227980,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:14+00:00",
       "listing_count": 1,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F705",
       "name": "SECRID X FREITAG",
       "official_attributes": {
@@ -227510,14 +228030,14 @@
         "score": 72,
         "worth_email": true
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 120.0,
       "primary_color": "红色",
       "secondary_colors": [],
       "sku": "F705_010000652425",
       "source_key": "F705",
       "source_url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-17T13:53:05+00:00",
@@ -227528,6 +228048,11 @@
           "at": "2026-12-19T17:44:56+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:41+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag?v=010000652425"
@@ -227895,7 +228420,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000652458_2-20261214163937.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F705",
@@ -227949,7 +228474,7 @@
         "score": 81,
         "worth_email": true
       },
-      "previous_status": null,
+      "previous_status": "available",
       "price": 120.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
@@ -228064,7 +228589,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000652473_2-20261214164140.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F705",
@@ -228410,7 +228935,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000652486_2-20261214164219.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "F705",
@@ -228458,7 +228983,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": null,
+      "previous_status": "available",
       "price": 120.0,
       "primary_color": "白色",
       "secondary_colors": [],
@@ -229531,7 +230056,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:14+00:00",
       "listing_count": 2,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F705",
       "name": "SECRID X FREITAG",
       "official_attributes": {
@@ -229578,14 +230103,14 @@
         "score": 67,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 120.0,
       "primary_color": "digitaldruck",
       "secondary_colors": [],
       "sku": "F705_010000660833",
       "source_key": "F705",
       "source_url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-12T08:53:29+00:00",
@@ -229611,6 +230136,11 @@
           "at": "2026-12-19T17:44:56+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:41+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag?v=010000660833"
@@ -229727,7 +230257,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000660837_2-20260925083912.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F705",
@@ -230964,7 +231494,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000660869_2-20260925084108.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 4,
       "missing_checks": 0,
       "model": "F705",
@@ -232091,7 +232621,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000660892_2-20260925084218.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F705",
@@ -232271,7 +232801,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:14+00:00",
       "listing_count": 9,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "F705",
       "name": "SECRID X FREITAG",
       "official_attributes": {
@@ -232318,14 +232848,14 @@
         "score": 67,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 120.0,
       "primary_color": "灰色",
       "secondary_colors": [],
       "sku": "F705_010000660898",
       "source_key": "F705",
       "source_url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-10-27T13:03:39+00:00",
@@ -232456,6 +232986,11 @@
           "at": "2026-12-19T17:44:56+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:41+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/f705-secrid-x-freitag?v=010000660898"
@@ -232572,7 +233107,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000660903_2-20260925084257.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 10,
       "missing_checks": 0,
       "model": "F705",
@@ -232976,7 +233511,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000660914_2-20260925084354.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 4,
       "missing_checks": 0,
       "model": "F705",
@@ -234119,7 +234654,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000660936_2-20260925084516.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 3,
       "missing_checks": 0,
       "model": "F705",
@@ -236896,7 +237431,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000661005_2-20260925084914.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "F705",
@@ -238740,7 +239275,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000663216_2-20261027144719.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 6,
       "missing_checks": 0,
       "model": "F705",
@@ -244998,7 +245533,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000663294_2-20261027145100.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 9,
       "missing_checks": 0,
       "model": "F705",
@@ -247350,7 +247885,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000665748_2-20261113134204.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:44:56+00:00",
+      "last_seen_at": "2026-12-19T20:40:41+00:00",
       "listing_count": 6,
       "missing_checks": 0,
       "model": "F705",
@@ -261965,7 +262500,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539504_4-20261123084347.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -262327,7 +262862,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:21+00:00",
       "listing_count": 1,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "RF640",
       "name": "ROLLIN",
       "official_attributes": {
@@ -262373,14 +262908,14 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 125.0,
       "primary_color": "白色",
       "secondary_colors": [],
       "sku": "RF640-07_010000539509",
       "source_key": "RF640",
       "source_url": "https://freitag.ch/en_US/products/rf640-rollin",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-18T22:56:31+00:00",
@@ -262391,6 +262926,11 @@
           "at": "2026-12-19T17:45:04+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:49+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/rf640-rollin?v=010000539509"
@@ -262408,7 +262948,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539510_4-20261123084425.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "RF640",
@@ -263610,8 +264150,8 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539525_3-20261110153807.png",
         "https://frtg-product-images.s3.amazonaws.com/010000539525_4-20261110153813.png"
       ],
-      "is_relisted": true,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 4,
       "missing_checks": 0,
       "model": "RF640",
@@ -263659,7 +264199,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "sold",
+      "previous_status": "available",
       "price": 125.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
@@ -263913,8 +264453,8 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539528_3-20261123084453.png",
         "https://frtg-product-images.s3.amazonaws.com/010000539528_4-20261123084455.png"
       ],
-      "is_relisted": true,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 3,
       "missing_checks": 0,
       "model": "RF640",
@@ -263962,7 +264502,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "sold",
+      "previous_status": "available",
       "price": 125.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
@@ -264912,7 +265452,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:21+00:00",
       "listing_count": 1,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "RF640",
       "name": "ROLLIN",
       "official_attributes": {
@@ -264958,14 +265498,14 @@
         "score": 19,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 125.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
       "sku": "RF640-07_010000539544",
       "source_key": "RF640",
       "source_url": "https://freitag.ch/en_US/products/rf640-rollin",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-14T04:49:10+00:00",
@@ -264976,6 +265516,11 @@
           "at": "2026-12-19T17:45:04+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:49+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/rf640-rollin?v=010000539544"
@@ -265914,7 +266459,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539559_4-20261109162103.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -271944,7 +272489,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539637_4-20261109164220.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -272385,7 +272930,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539642_4-20261109162637.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -272756,7 +273301,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539646_4-20261109162650.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -274359,7 +274904,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539665_4-20261109162809.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -275586,7 +276131,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539678_4-20261109162927.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -276325,7 +276870,7 @@
       "is_relisted": false,
       "last_seen_at": "2026-12-19T13:26:21+00:00",
       "listing_count": 1,
-      "missing_checks": 1,
+      "missing_checks": 2,
       "model": "RF640",
       "name": "ROLLIN",
       "official_attributes": {
@@ -276371,14 +276916,14 @@
         "score": 26,
         "worth_email": false
       },
-      "previous_status": "available",
+      "previous_status": "possibly_sold",
       "price": 125.0,
       "primary_color": "银色",
       "secondary_colors": [],
       "sku": "RF640-07_010000539690",
       "source_key": "RF640",
       "source_url": "https://freitag.ch/en_US/products/rf640-rollin",
-      "status": "possibly_sold",
+      "status": "sold",
       "status_history": [
         {
           "at": "2026-12-18T22:56:31+00:00",
@@ -276389,6 +276934,11 @@
           "at": "2026-12-19T17:45:04+00:00",
           "reason": "first_missing_check",
           "status": "possibly_sold"
+        },
+        {
+          "at": "2026-12-19T20:40:49+00:00",
+          "reason": "two_valid_checks",
+          "status": "sold"
         }
       ],
       "url": "https://freitag.ch/en_US/products/rf640-rollin?v=010000539690"
@@ -277333,7 +277883,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539705_4-20261109163126.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "RF640",
@@ -277970,7 +278520,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539715_4-20261123084656.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -278406,7 +278956,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539720_4-20261123084726.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 3,
       "missing_checks": 0,
       "model": "RF640",
@@ -279149,7 +279699,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539731_4-20261123093638.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -279228,7 +279778,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539732_4-20261123093643.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -279518,8 +280068,8 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539735_3-20261123093659.png",
         "https://frtg-product-images.s3.amazonaws.com/010000539735_4-20261123093700.png"
       ],
-      "is_relisted": true,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "is_relisted": false,
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 3,
       "missing_checks": 0,
       "model": "RF640",
@@ -279567,7 +280117,7 @@
         "score": 12,
         "worth_email": false
       },
-      "previous_status": "sold",
+      "previous_status": "available",
       "price": 125.0,
       "primary_color": "蓝色",
       "secondary_colors": [],
@@ -279627,7 +280177,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539736_4-20261123093707.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 3,
       "missing_checks": 0,
       "model": "RF640",
@@ -279735,7 +280285,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539737_4-20261123093713.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -279905,7 +280455,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539740_4-20261123093731.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -281096,7 +281646,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539754_4-20261123093821.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -281441,7 +281991,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539759_4-20261123084919.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -281888,7 +282438,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539765_4-20261123084956.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -282240,7 +282790,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539772_4-20261123085039.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 2,
       "missing_checks": 0,
       "model": "RF640",
@@ -283061,7 +283611,7 @@
         "https://frtg-product-images.s3.amazonaws.com/010000539783_4-20261123085141.png"
       ],
       "is_relisted": false,
-      "last_seen_at": "2026-12-19T17:45:04+00:00",
+      "last_seen_at": "2026-12-19T20:40:49+00:00",
       "listing_count": 1,
       "missing_checks": 0,
       "model": "RF640",
@@ -284588,18 +285138,6 @@
     }
   },
   "runs": [
-    {
-      "errors": [],
-      "failed_sources": 0,
-      "finished_at": "2026-11-14T02:32:37+00:00",
-      "new_events": 10,
-      "started_at": "2026-11-14T02:32:08+00:00",
-      "status": "success",
-      "successful_sources": 5,
-      "warnings": [
-        "F640: 官方商品页返回 404；仅记录源不可用，不视为售罄"
-      ]
-    },
     {
       "errors": [],
       "failed_sources": 0,
@@ -286426,6 +286964,32 @@
       "finished_at": "2026-12-19T17:46:33+00:00",
       "new_events": 24,
       "started_at": "2026-12-19T17:44:52+00:00",
+      "status": "partial",
+      "successful_sources": 5,
+      "warnings": [
+        "F640: 官方商品页返回 404；仅记录源不可用，不视为售罄"
+      ]
+    },
+    {
+      "errors": [
+        "F52-X: 官方商品页返回 404；仅记录源不可用，不视为售罄",
+        "F201-X: 官方商品页返回 404；仅记录源不可用，不视为售罄",
+        "F07-X: 官方商品页返回 404；仅记录源不可用，不视为售罄",
+        "F08-X: 官方商品页返回 404；仅记录源不可用，不视为售罄",
+        "F729: 官方商品页返回 404；仅记录源不可用，不视为售罄",
+        "RF533: 官方商品页返回 404；仅记录源不可用，不视为售罄",
+        "RF555: 官方商品页返回 404；仅记录源不可用，不视为售罄",
+        "F558: 页面没有 allVariants 商品库存列表",
+        "F560: 官方商品页返回 404；仅记录源不可用，不视为售罄",
+        "F600: 官方商品页返回 404；仅记录源不可用，不视为售罄",
+        "F660: 页面没有 allVariants 商品库存列表",
+        "F733: 官方商品页返回 404；仅记录源不可用，不视为售罄",
+        "RF725: 官方商品页返回 404；仅记录源不可用，不视为售罄"
+      ],
+      "failed_sources": 13,
+      "finished_at": "2026-12-19T20:42:00+00:00",
+      "new_events": 8,
+      "started_at": "2026-12-19T20:40:37+00:00",
       "status": "partial",
       "successful_sources": 5,
       "warnings": [
